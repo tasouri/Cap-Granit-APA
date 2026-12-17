@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carte & territoire — Cap Granit APA</title>
-  <meta name="description" content="Carte des tournées hebdomadaires, tableau des communes par jour et action territoriale de Cap Granit APA.">
+  <title>Carte &amp; action territoriale — Cap Granit APA</title>
+  <meta name="description" content="Carte hebdomadaire des tournées de Cap Granit APA sur la Côte de Granit Rose, action locale de prévention et secteurs couverts jour par jour.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,25 +16,20 @@
         <img src="logo-cap-granit.svg" alt="Logo Cap Granit APA" class="brand-logo">
         <span class="brand-text">Cap Granit <strong>APA</strong></span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu de navigation">
-      <label for="nav-toggle" class="nav-toggle-label">
-        <span class="nav-toggle-bars" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-        Menu
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
       </label>
       <nav class="site-nav" aria-label="Navigation principale">
         <ul>
           <li><a href="index.html">Accueil</a></li>
           <li><a href="a-propos.html">Le projet</a></li>
-          <li><a href="offres.html">Offres &amp; tarifs</a></li>
+          <li><a href="offres.html">Offres</a></li>
           <li><a href="territoire.html" class="active" aria-current="page">Territoire</a></li>
           <li><a href="partenaires.html">Partenaires</a></li>
           <li><a href="informations.html">Informations</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="reservation-devis.html" class="nav-cta">Réservation / devis</a></li>
+          <li><a href="formulaire.html" class="nav-cta">Réservation / devis</a></li>
         </ul>
       </nav>
     </div>
@@ -43,134 +38,138 @@
   <main id="contenu-principal">
     <section class="page-banner">
       <div class="container">
-        <p class="eyebrow">Carte et proximité</p>
-        <h1>Carte des tournées et action territoriale</h1>
-        <p>Un découpage simple par secteurs autour de Lannion pour limiter les trajets inutiles et intervenir partout sur la Côte de Granit Rose et le Trégor.</p>
+        <p class="eyebrow">Itinérance &amp; proximité</p>
+        <h1>Carte &amp; action territoriale</h1>
+        <p>Nos tournées sont regroupées par secteur du lundi au vendredi pour limiter les déplacements inutiles et rester disponibles partout sur la Côte de Granit Rose.</p>
       </div>
     </section>
 
-    <section class="section" id="carte">
+    <section class="section">
       <div class="container">
-        <div class="section-header">
-          <h2>La carte hebdomadaire des secteurs</h2>
-          <p>Chaque journée regroupe des communes voisines afin de réduire la consommation de carburant et consacrer davantage de temps aux participants.</p>
-        </div>
         <div class="map-card">
-          <img src="carte-trajet.svg" alt="Carte des 5 secteurs hebdomadaires de Cap Granit APA autour de Lannion, Perros-Guirec, Ploumanac'h, Trégastel, Île-Grande, Pleumeur-Bodou, Trébeurden, Penvénan et Tréguier">
+          <img src="carte-trajet.svg" alt="Carte des tournées hebdomadaires de Cap Granit APA autour de Lannion, Perros-Guirec, Trégastel, Trébeurden, Penvénan et Tréguier">
           <div class="map-caption">
-            <p class="mb-0"><strong>Distance totale estimée :</strong> environ 195 km par semaine, répartis sur 5 secteurs + le samedi matin.</p>
+            <p class="mb-0"><strong>Distance moyenne :</strong> ~195 km par semaine • <strong>5 secteurs</strong> + marche nordique le samedi matin.</p>
+            <a href="formulaire.html" class="btn btn-granit btn-sm">Vérifier ma commune</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-granit" id="programme">
+    <section class="section section-doux">
       <div class="container">
         <div class="section-header">
-          <h2>Où passe l'utilitaire chaque jour ?</h2>
-          <p>Consultez simplement le tableau ci-dessous pour repérer le jour correspondant à votre commune.</p>
+          <h2>Détail des secteurs jour par jour</h2>
+          <p>Cliquez sur une journée pour afficher les communes et le type d'intervention prévu.</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Jour</th>
-                <th>Secteur et communes</th>
-                <th>Activité principale</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Lundi (~25 km)</th>
-                <td>Lannion et Saint-Quay-Perros</td>
-                <td>Interventions en établissements le matin, séances à domicile l'après-midi et bilans initiaux.</td>
-              </tr>
-              <tr>
-                <th scope="row">Mardi (~32 km)</th>
-                <td>Perros-Guirec, Ploumanac'h et Louannec</td>
-                <td>Marche nordique douce à Trestraou (10 h–11 h 30), puis ateliers en résidence et domiciles l'après-midi.</td>
-              </tr>
-              <tr>
-                <th scope="row">Mercredi (~38 km)</th>
-                <td>Trégastel, Île-Grande, Pleumeur-Bodou et Trébeurden</td>
-                <td>Séances pour les particuliers isolés, proches aidants et petits groupes associatifs.</td>
-              </tr>
-              <tr>
-                <th scope="row">Jeudi (~48 km)</th>
-                <td>Penvénan, Tréguier et communes rurales voisines</td>
-                <td>Ateliers en salles communales (mairies, CCAS), cycles prévention des chutes et marche nordique (14 h–15 h 30).</td>
-              </tr>
-              <tr>
-                <th scope="row">Vendredi (~40 km)</th>
-                <td>Ensemble du secteur selon demandes</td>
-                <td>Établissements sous convention, rencontres partenaires, suivi administratif et reports météo.</td>
-              </tr>
-              <tr>
-                <th scope="row">Samedi matin (~15 km)</th>
-                <td>Trébeurden, Pleumeur-Bodou, Trégastel et Lannion (en rotation)</td>
-                <td>Sortie conviviale de marche nordique tout public (9 h 30–11 h 00).</td>
-              </tr>
-            </tbody>
-          </table>
+
+        <div class="accordion-list">
+          <details class="accordion" open>
+            <summary>Lundi — Lannion et Saint-Quay-Perros (~25 km)</summary>
+            <div class="accordion-body">
+              <p class="mb-0">Interventions en structures le matin et séances individuelles à domicile l'après-midi.</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Mardi — Perros-Guirec, Ploumanac'h et Louannec (~32 km)</summary>
+            <div class="accordion-body">
+              <p class="mb-0">Marche nordique douce à Trestraou (10 h – 11 h 30), puis ateliers en résidence et séances à domicile l'après-midi.</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Mercredi — Trégastel, Île-Grande, Pleumeur-Bodou et Trébeurden (~38 km)</summary>
+            <div class="accordion-body">
+              <p class="mb-0">Tournée littorale ouest pour les particuliers, proches aidants et petits groupes associatifs.</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Jeudi — Penvénan, Tréguier et communes rurales (~48 km)</summary>
+            <div class="accordion-body">
+              <p class="mb-0">Ateliers en salles communales (mairies / CCAS), cycles prévention des chutes et marche nordique adaptée (14 h – 15 h 30).</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Vendredi — Établissements, bilans et rattrapages (~40 km)</summary>
+            <div class="accordion-body">
+              <p class="mb-0">Journée dédiée aux EHPAD sous convention, rendez-vous de suivi et créneaux de report météo.</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Samedi matin — Marche nordique sur le littoral (~15 km)</summary>
+            <div class="accordion-body">
+              <p class="mb-0">Sortie collective tout public (9 h 30 – 11 h 00) en rotation sur Trébeurden, Pleumeur-Bodou, Trégastel et Lannion.</p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section" id="action-territoriale">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Action territoriale &amp; prévention</p>
-          <h2>Un service pensé pour tous les territoires</h2>
-          <p>
-            L'objectif est de rapprocher l'activité physique adaptée des habitants qui vivent loin des grandes villes, en travaillant main dans la main avec les <strong>mairies</strong>, les <strong>intercommunalités</strong>, les <strong>mutuelles</strong>, l'<strong>ARS Bretagne</strong> et les <strong>services départementaux du sport</strong>.
-          </p>
+    <section class="section">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Action locale</p>
+          <h2>Une présence pensée pour les communes rurales</h2>
+          <p>En regroupant les interventions par secteurs et en collaborant avec les mairies, les mutuelles, l'ARS Bretagne et le département, Cap Granit APA contribue à réduire l'éloignement des publics fragiles.</p>
+          <ul class="check-list">
+            <li>Ateliers de prévention des chutes accessibles près de chez soi</li>
+            <li>Moins de trajets à vide grâce au découpage hebdomadaire</li>
+            <li>Partage des salles communales et relais local</li>
+          </ul>
+          <a href="partenaires.html" class="btn btn-primary">Voir nos partenaires</a>
         </div>
-
-        <ul class="check-list check-list-centered">
-          <li>Ateliers prévention des chutes et équilibre organisés dans les salles communales et CCAS</li>
-          <li>Actions sport-santé pouvant être soutenues ou relayées par les mutuelles</li>
-          <li>Tournées regroupées pour limiter les déplacements à vide</li>
-        </ul>
-
-        <h3 class="text-center mb-0">Repères clés du projet</h3>
-        <div class="stats-grid mt-sm">
-          <div class="stat-item">
-            <span class="stat-value">1</span>
-            <span class="stat-label">Utilitaire aménagé qui se déplace partout</span>
+        <div class="stat-panel">
+          <h3>Repères clés</h3>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-value">1</span>
+              <span class="stat-label">Utilitaire aménagé mobile</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">5</span>
+              <span class="stat-label">Secteurs organisés par jour</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">48 h</span>
+              <span class="stat-label">Délai de réponse aux demandes</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">100 %</span>
+              <span class="stat-label">Séances adaptées à chaque personne</span>
+            </div>
           </div>
-          <div class="stat-item">
-            <span class="stat-value">5</span>
-            <span class="stat-label">Secteurs organisés sur la Côte de Granit Rose</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">48 h</span>
-            <span class="stat-label">Délai de réponse garanti à chaque demande</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">100 %</span>
-            <span class="stat-label">Séances adaptées aux capacités de chacun</span>
-          </div>
-        </div>
-
-        <div class="info-callout mt-lg">
-          <p><strong>Votre commune n'apparaît pas sur la carte ?</strong> Demandez une vérification rapide via le formulaire.</p>
-          <a href="reservation-devis.html" class="btn btn-primary">Vérifier ma commune</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">Cap Granit <strong>APA</strong> — Micro-entreprise (projet fictif M2 STAPS)</p>
-      <nav aria-label="Liens utiles">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Cap Granit <strong>APA</strong></p>
+        <p class="mb-0">Activité Physique Adaptée itinérante sur la Côte de Granit Rose et le Trégor (22).</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
         <ul class="footer-links">
-          <li><a href="informations.html#rgpd">Données personnelles (RGPD)</a></li>
-          <li><a href="partenaires.html#credits">Crédits des visuels</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="a-propos.html">Le projet</a></li>
+          <li><a href="offres.html">Offres &amp; marche</a></li>
+          <li><a href="territoire.html">Carte &amp; action territoriale</a></li>
+          <li><a href="partenaires.html">Partenaires</a></li>
         </ul>
-      </nav>
-      <p class="footer-copy">&copy; 2026 Cap Granit APA — Tous droits réservés.</p>
+      </div>
+      <div>
+        <h4>Accès directs</h4>
+        <ul class="footer-links">
+          <li><a href="informations.html">Informations</a></li>
+          <li><a href="formulaire.html">Réservation / devis</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="credits.html">Crédits &amp; mentions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Cap Granit APA</span>
+      <a href="credits.html">Sources, éditeur et protection des données</a>
     </div>
   </footer>
 </body>

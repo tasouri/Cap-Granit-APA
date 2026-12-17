@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Accueil — Cap Granit APA</title>
-  <meta name="description" content="Activité physique adaptée mobile sur la Côte de Granit Rose : accès clair à toutes les rubriques du site Cap Granit APA.">
+  <meta name="description" content="Activité Physique Adaptée itinérante sur la Côte de Granit Rose : domicile, établissements, collectivités et marche nordique.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,25 +16,20 @@
         <img src="logo-cap-granit.svg" alt="Logo Cap Granit APA" class="brand-logo">
         <span class="brand-text">Cap Granit <strong>APA</strong></span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu de navigation">
-      <label for="nav-toggle" class="nav-toggle-label">
-        <span class="nav-toggle-bars" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-        Menu
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
       </label>
       <nav class="site-nav" aria-label="Navigation principale">
         <ul>
           <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
           <li><a href="a-propos.html">Le projet</a></li>
-          <li><a href="offres.html">Offres &amp; tarifs</a></li>
+          <li><a href="offres.html">Offres</a></li>
           <li><a href="territoire.html">Territoire</a></li>
           <li><a href="partenaires.html">Partenaires</a></li>
           <li><a href="informations.html">Informations</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="reservation-devis.html" class="nav-cta">Réservation / devis</a></li>
+          <li><a href="formulaire.html" class="nav-cta">Réservation / devis</a></li>
         </ul>
       </nav>
     </div>
@@ -47,80 +42,62 @@
           <p class="eyebrow">Côte de Granit Rose • Côtes-d'Armor (22)</p>
           <h1>Cap Granit <span>APA</span></h1>
           <p class="hero-lead">
-            Un enseignant en Activité Physique Adaptée se déplace avec son utilitaire équipé chez les particuliers, dans les établissements d'accueil et auprès des communes. Des sorties collectives de marche nordique sont aussi proposées sur inscription.
+            Un enseignant en Activité Physique Adaptée se déplace avec un utilitaire équipé directement chez les particuliers, dans les établissements d'accueil et auprès des communes pour préserver la mobilité, l'autonomie et le lien social.
           </p>
+          <div class="btn-group">
+            <a href="formulaire.html" class="btn btn-granit btn-lg">Réservation / devis</a>
+            <a href="offres.html" class="btn btn-outline-light btn-lg">Voir les offres</a>
+          </div>
         </div>
         <figure class="hero-media">
-          <img src="hero-granit-rose.svg" alt="Utilitaire Cap Granit APA roulant le long de la Côte de Granit Rose devant le phare de Ploumanac'h">
+          <img src="hero-granit-rose.svg" alt="Illustration de l'utilitaire Cap Granit APA circulant sur la Côte de Granit Rose">
+          <figcaption>Votre salle de sport-santé mobile, de Lannion à Tréguier.</figcaption>
         </figure>
       </div>
-      <svg class="wave-divider" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0,25 C280,68 560,0 840,34 C1100,64 1300,14 1440,28 L1440,60 L0,60 Z" fill="#ffffff"/>
+      <svg class="wave-divider" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,20 C320,54 640,0 960,28 C1200,48 1340,12 1440,22 L1440,48 L0,48 Z" fill="#ffffff"/>
       </svg>
     </section>
 
-    <section class="section" aria-labelledby="titre-navigation-accueil">
+    <section class="section" aria-labelledby="titre-acces">
       <div class="container">
         <div class="section-header">
-          <h2 id="titre-navigation-accueil">Accéder aux pages du site</h2>
-          <p>Choisissez la rubrique adaptée à votre situation : particulier, senior, proche aidant, salarié d'établissement ou agent de collectivité.</p>
+          <h2 id="titre-acces">Accéder aux pages du site</h2>
+          <p>Choisissez la rubrique adaptée à votre situation.</p>
         </div>
 
-        <nav class="home-nav-grid" aria-label="Accès aux différentes pages du site">
-          <a href="a-propos.html" class="nav-tile">
-            <div>
-              <span class="nav-tile-title">Le projet</span>
-              <span class="nav-tile-desc">Qui intervient et quel matériel est embarqué dans l'utilitaire.</span>
-            </div>
-            <span class="nav-tile-arrow">Ouvrir la page</span>
+        <nav class="home-nav-grid" aria-label="Accès à toutes les pages du site">
+          <a href="a-propos.html" class="home-nav-btn">
+            <strong>Le projet</strong>
+            <span>Le fondateur, l'utilitaire équipé et le fonctionnement.</span>
           </a>
-
-          <a href="offres.html" class="nav-tile">
-            <div>
-              <span class="nav-tile-title">Offres &amp; tarifs</span>
-              <span class="nav-tile-desc">Séances à domicile, ateliers en établissement, marche nordique et questions fréquentes.</span>
-            </div>
-            <span class="nav-tile-arrow">Ouvrir la page</span>
+          <a href="offres.html" class="home-nav-btn">
+            <strong>Offres &amp; marche</strong>
+            <span>Domicile, établissements, marche nordique et tarifs.</span>
           </a>
-
-          <a href="territoire.html" class="nav-tile">
-            <div>
-              <span class="nav-tile-title">Carte &amp; territoire</span>
-              <span class="nav-tile-desc">La carte des tournées, les jours de passage par commune et notre action locale.</span>
-            </div>
-            <span class="nav-tile-arrow">Ouvrir la page</span>
+          <a href="territoire.html" class="home-nav-btn">
+            <strong>Carte &amp; action territoriale</strong>
+            <span>Secteurs de tournée, carte et repères locaux.</span>
           </a>
-
-          <a href="partenaires.html" class="nav-tile">
-            <div>
-              <span class="nav-tile-title">Partenaires</span>
-              <span class="nav-tile-desc">Mairies, mutuelles, ARS Bretagne, service des sports et crédits des visuels.</span>
-            </div>
-            <span class="nav-tile-arrow">Ouvrir la page</span>
+          <a href="partenaires.html" class="home-nav-btn">
+            <strong>Partenaires</strong>
+            <span>Mairies, mutuelles, ARS Bretagne et département.</span>
           </a>
-
-          <a href="informations.html" class="nav-tile">
-            <div>
-              <span class="nav-tile-title">Informations</span>
-              <span class="nav-tile-desc">Présentation complète du projet, objectifs, suivi, budget et protection des données.</span>
-            </div>
-            <span class="nav-tile-arrow">Ouvrir la page</span>
+          <a href="informations.html" class="home-nav-btn">
+            <strong>Informations</strong>
+            <span>Publics accueillis, objectifs et organisation.</span>
           </a>
-
-          <a href="contact.html" class="nav-tile">
-            <div>
-              <span class="nav-tile-title">Contact</span>
-              <span class="nav-tile-desc">Téléphone, e-mail, horaires de contact et liens utiles.</span>
-            </div>
-            <span class="nav-tile-arrow">Ouvrir la page</span>
+          <a href="formulaire.html" class="home-nav-btn home-nav-btn-accent">
+            <strong>Réservation / devis</strong>
+            <span>Demander un devis ou réserver une première séance.</span>
           </a>
-
-          <a href="reservation-devis.html" class="nav-tile nav-tile-featured">
-            <div>
-              <span class="nav-tile-title">Réservation / devis</span>
-              <span class="nav-tile-desc">Remplir le formulaire en ligne pour réserver une séance ou demander un devis gratuit.</span>
-            </div>
-            <span class="nav-tile-arrow">Accéder au formulaire</span>
+          <a href="contact.html" class="home-nav-btn">
+            <strong>Contact</strong>
+            <span>Coordonnées, horaires et zone d'intervention.</span>
+          </a>
+          <a href="credits.html" class="home-nav-btn">
+            <strong>Crédits &amp; mentions</strong>
+            <span>Sources des images, éditeur et protection des données.</span>
           </a>
         </nav>
       </div>
@@ -128,16 +105,33 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">Cap Granit <strong>APA</strong> — Micro-entreprise (projet fictif M2 STAPS)</p>
-      <nav aria-label="Liens utiles">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Cap Granit <strong>APA</strong></p>
+        <p class="mb-0">Activité Physique Adaptée itinérante sur la Côte de Granit Rose et le Trégor (22).</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
         <ul class="footer-links">
-          <li><a href="informations.html#rgpd">Données personnelles (RGPD)</a></li>
-          <li><a href="partenaires.html#credits">Crédits des visuels</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="a-propos.html">Le projet</a></li>
+          <li><a href="offres.html">Offres &amp; marche</a></li>
+          <li><a href="territoire.html">Carte &amp; action territoriale</a></li>
+          <li><a href="partenaires.html">Partenaires</a></li>
         </ul>
-      </nav>
-      <p class="footer-copy">&copy; 2026 Cap Granit APA — Tous droits réservés.</p>
+      </div>
+      <div>
+        <h4>Accès directs</h4>
+        <ul class="footer-links">
+          <li><a href="informations.html">Informations</a></li>
+          <li><a href="formulaire.html">Réservation / devis</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="credits.html">Crédits &amp; mentions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Cap Granit APA</span>
+      <a href="credits.html">Sources, éditeur et protection des données</a>
     </div>
   </footer>
 </body>
