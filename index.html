@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cap Granit APA — Activité Physique Adaptée itinérante sur la Côte de Granit Rose</title>
-  <meta name="description" content="Enseignant en Activité Physique Adaptée (APA) itinérant avec utilitaire équipé sur la Côte de Granit Rose : domicile, EHPAD, marche nordique, mairies, ARS et mutuelles.">
+  <title>Accueil — Cap Granit APA</title>
+  <meta name="description" content="Activité physique adaptée mobile sur la Côte de Granit Rose : accès clair à toutes les rubriques du site Cap Granit APA.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,20 +16,25 @@
         <img src="logo-cap-granit.svg" alt="Logo Cap Granit APA" class="brand-logo">
         <span class="brand-text">Cap Granit <strong>APA</strong></span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu">
-      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu de navigation">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        Menu
       </label>
       <nav class="site-nav" aria-label="Navigation principale">
         <ul>
           <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
-          <li><a href="a-propos.html">Le Projet</a></li>
-          <li><a href="offres.html">Offres &amp; Marche</a></li>
+          <li><a href="a-propos.html">Le projet</a></li>
+          <li><a href="offres.html">Offres &amp; tarifs</a></li>
+          <li><a href="territoire.html">Territoire</a></li>
           <li><a href="partenaires.html">Partenaires</a></li>
           <li><a href="informations.html">Informations</a></li>
-          <li><a href="formulaire.html" class="nav-cta">Contact / Devis</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="reservation-devis.html" class="nav-cta">Réservation / devis</a></li>
         </ul>
       </nav>
     </div>
@@ -39,235 +44,100 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">Côte de Granit Rose &bull; Côtes-d'Armor (22)</p>
+          <p class="eyebrow">Côte de Granit Rose • Côtes-d'Armor (22)</p>
           <h1>Cap Granit <span>APA</span></h1>
           <p class="hero-lead">
-            Imaginez un utilitaire qui longe les rochers roses de Bretagne, rempli non pas de touristes, mais de matériel de sport-santé et d'un enseignant en Activité Physique Adaptée.
-            Cap Granit APA vient directement chez les particuliers, dans les EHPAD et auprès des communes pour préserver la mobilité, l'autonomie et le lien social.
-            Nous animons aussi des sorties collectives de marche nordique conviviales sur inscription, du sentier de Trestraou à Trébeurden.
+            Un enseignant en Activité Physique Adaptée se déplace avec son utilitaire équipé chez les particuliers, dans les établissements d'accueil et auprès des communes. Des sorties collectives de marche nordique sont aussi proposées sur inscription.
           </p>
-          <div class="btn-group">
-            <a href="formulaire.html" class="btn btn-granit btn-lg">Demander un devis / Réserver</a>
-            <a href="a-propos.html#trajet" class="btn btn-outline-light btn-lg">Voir la carte du trajet</a>
-          </div>
-          <ul class="hero-badges">
-            <li>À domicile &amp; en EHPAD</li>
-            <li>Marche nordique encadrée</li>
-            <li>Mairies, Mutuelles &amp; ARS</li>
-          </ul>
         </div>
         <figure class="hero-media">
-          <img src="hero-granit-rose.svg" alt="Illustration de l'utilitaire Cap Granit APA circulant devant le phare de Ploumanac'h sur la Côte de Granit Rose">
-          <figcaption>Votre salle d'APA mobile : de Lannion à Perros-Guirec, jusqu'à Tréguier.</figcaption>
+          <img src="hero-granit-rose.svg" alt="Utilitaire Cap Granit APA roulant le long de la Côte de Granit Rose devant le phare de Ploumanac'h">
         </figure>
       </div>
       <svg class="wave-divider" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0,25 C280,68 560,0 840,34 C1100,64 1300,14 1440,28 L1440,60 L0,60 Z" fill="#fcf8f6"/>
+        <path d="M0,25 C280,68 560,0 840,34 C1100,64 1300,14 1440,28 L1440,60 L0,60 Z" fill="#ffffff"/>
       </svg>
     </section>
 
-    <section class="section">
+    <section class="section" aria-labelledby="titre-navigation-accueil">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Explorer en un clic</p>
-          <h2>Nos offres et accès directs aux pages du site</h2>
-          <p>Chaque besoin trouve une formule claire : cliquez sur un raccourci pour accéder directement à la rubrique qui vous intéresse.</p>
-          <div class="quick-links-bar">
-            <a href="offres.html#domicile" class="quick-pill">🏠 APA à domicile</a>
-            <a href="offres.html#structures" class="quick-pill">🏥 EHPAD &amp; accueil</a>
-            <a href="offres.html#marche-nordique" class="quick-pill">🥾 Marche nordique</a>
-            <a href="a-propos.html#trajet" class="quick-pill">🗺️ Carte du trajet</a>
-            <a href="partenaires.html" class="quick-pill">🤝 Mairies &amp; ARS</a>
-            <a href="informations.html" class="quick-pill">📊 Fiche marketing</a>
-          </div>
+          <h2 id="titre-navigation-accueil">Accéder aux pages du site</h2>
+          <p>Choisissez la rubrique adaptée à votre situation : particulier, senior, proche aidant, salarié d'établissement ou agent de collectivité.</p>
         </div>
 
-        <div class="grid grid-3">
-          <article class="card">
-            <img src="seance-domicile.svg" alt="Séance d'activité physique adaptée à domicile avec un senior et du matériel léger" class="card-img">
-            <div class="card-body">
-              <span class="tag">Particuliers (B2C)</span>
-              <h3>APA à domicile</h3>
-              <p>Des séances individuelles de 45 à 60 minutes dans votre salon pour entretenir l'équilibre, retrouver confiance et bouger sans avoir à faire 30 kilomètres. Tout le matériel arrive désinfecté dans l'utilitaire.</p>
-              <div class="card-actions">
-                <a href="offres.html#domicile" class="btn btn-primary btn-sm">Tarifs &amp; détails</a>
-                <a href="formulaire.html" class="btn btn-granit btn-sm">Séance d'essai</a>
-              </div>
+        <nav class="home-nav-grid" aria-label="Accès aux différentes pages du site">
+          <a href="a-propos.html" class="nav-tile">
+            <div>
+              <span class="nav-tile-title">Le projet</span>
+              <span class="nav-tile-desc">Qui intervient et quel matériel est embarqué dans l'utilitaire.</span>
             </div>
-          </article>
+            <span class="nav-tile-arrow">Ouvrir la page</span>
+          </a>
 
-          <article class="card">
-            <img src="atelier-ehpad.svg" alt="Atelier collectif de motricité et d'équilibre en résidence autonomie ou EHPAD" class="card-img">
-            <div class="card-body">
-              <span class="tag tag-bleu">Structures (B2B)</span>
-              <h3>EHPAD &amp; maisons d'accueil</h3>
-              <p>Des cycles réguliers et contractualisés pour prévenir les chutes, stimuler la motricité douce et créer un rendez-vous convivial attendu chaque semaine par les résidents et les équipes soignantes.</p>
-              <div class="card-actions">
-                <a href="offres.html#structures" class="btn btn-primary btn-sm">Forfaits B2B</a>
-                <a href="partenaires.html" class="btn btn-outline btn-sm">Partenariats</a>
-              </div>
+          <a href="offres.html" class="nav-tile">
+            <div>
+              <span class="nav-tile-title">Offres &amp; tarifs</span>
+              <span class="nav-tile-desc">Séances à domicile, ateliers en établissement, marche nordique et questions fréquentes.</span>
             </div>
-          </article>
+            <span class="nav-tile-arrow">Ouvrir la page</span>
+          </a>
 
-          <article class="card">
-            <img src="marche-nordique.svg" alt="Groupe pratiquant la marche nordique sur un sentier côtier de la Côte de Granit Rose" class="card-img">
-            <div class="card-body">
-              <span class="tag tag-vert">Collectif &bull; Inscription</span>
-              <h3>Marche nordique adaptée</h3>
-              <p>Sorties de 1 h 30 en plein air sur les sentiers accessibles du littoral (Perros-Guirec, Trégastel, Île-Grande, Trébeurden). Prêt de bâtons inclus pour découvrir en douceur, groupes limités à 12–14 personnes.</p>
-              <div class="card-actions">
-                <a href="offres.html#marche-nordique" class="btn btn-primary btn-sm">Planning</a>
-                <a href="formulaire.html" class="btn btn-granit btn-sm">Réserver</a>
-              </div>
+          <a href="territoire.html" class="nav-tile">
+            <div>
+              <span class="nav-tile-title">Carte &amp; territoire</span>
+              <span class="nav-tile-desc">La carte des tournées, les jours de passage par commune et notre action locale.</span>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
+            <span class="nav-tile-arrow">Ouvrir la page</span>
+          </a>
 
-    <section class="section section-white" id="apercu-trajet">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Itinérance maline</p>
-          <h2>La carte de nos tournées sur la Côte de Granit Rose</h2>
-          <p>Un découpage hebdomadaire intelligent par secteurs géographiques pour limiter les kilomètres à vide, réduire l'empreinte carburant et consacrer un maximum de temps aux bénéficiaires.</p>
-        </div>
-        <div class="map-card">
-          <img src="carte-trajet.svg" alt="Carte schématique du trajet hebdomadaire de Cap Granit APA autour de Lannion, Perros-Guirec, Trégastel, Trébeurden, Penvénan et Tréguier">
-          <div class="map-caption">
-            <p class="mb-0"><strong>5 secteurs couverts</strong> du lundi au vendredi + <strong>marche nordique le samedi matin</strong>.</p>
-            <div class="btn-group mb-0">
-              <a href="a-propos.html#trajet" class="btn btn-primary btn-sm">Voir le détail jour par jour</a>
-              <a href="formulaire.html" class="btn btn-granit btn-sm">Vérifier ma commune</a>
+          <a href="partenaires.html" class="nav-tile">
+            <div>
+              <span class="nav-tile-title">Partenaires</span>
+              <span class="nav-tile-desc">Mairies, mutuelles, ARS Bretagne, service des sports et crédits des visuels.</span>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
+            <span class="nav-tile-arrow">Ouvrir la page</span>
+          </a>
 
-    <section class="section section-granit">
-      <div class="container split-grid">
-        <div>
-          <p class="eyebrow">Action territoriale &amp; prévention</p>
-          <h2>Un maillage local avec les acteurs du sport-santé</h2>
-          <p>
-            Parce que la prévention en santé publique se construit collectivement, Cap Granit APA collabore avec les <strong>mairies</strong>, les <strong>intercommunalités</strong>, les <strong>mutuelles</strong>, l'<strong>ARS Bretagne</strong> et les <strong>services départementaux du sport</strong> pour rendre l'activité physique accessible partout, même loin des grands centres.
-          </p>
-          <ul class="check-list">
-            <li>Cycles d'ateliers prévention des chutes et équilibre pour les communes et CCAS</li>
-            <li>Programmes sport-santé relayés ou cofinancés par les mutuelles</li>
-            <li>Tournées hebdomadaires optimisées par secteurs pour réduire les trajets à vide</li>
-          </ul>
-          <div class="btn-group mb-0">
-            <a href="partenaires.html" class="btn btn-primary">Espace collectivités &amp; partenaires</a>
-            <a href="https://www.bretagne.ars.sante.fr/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Site ARS Bretagne ↗</a>
-          </div>
-        </div>
-        <div class="stat-panel">
-          <h3>Repères clés du projet</h3>
-          <div class="stats-grid">
-            <div class="stat-item">
-              <span class="stat-value">1</span>
-              <span class="stat-label">Utilitaire aménagé pour intervenir partout</span>
+          <a href="informations.html" class="nav-tile">
+            <div>
+              <span class="nav-tile-title">Informations</span>
+              <span class="nav-tile-desc">Présentation complète du projet, objectifs, suivi, budget et protection des données.</span>
             </div>
-            <div class="stat-item">
-              <span class="stat-value">48 h</span>
-              <span class="stat-label">Délai de réponse garanti à chaque demande</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">5</span>
-              <span class="stat-label">Secteurs optimisés sur la Côte de Granit Rose</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">100 %</span>
-              <span class="stat-label">Séances adaptées aux capacités de chacun</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+            <span class="nav-tile-arrow">Ouvrir la page</span>
+          </a>
 
-    <section class="section section-white">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Ressources, vidéos &amp; réseau</p>
-          <h2>Aller plus loin avec nos liens utiles</h2>
-          <p>Découvrez le profil LinkedIn du fondateur, des vidéos de démonstration autour de l'APA et de la marche nordique, ainsi que les portails santé officiels.</p>
-        </div>
-        <div class="link-hub">
-          <article class="link-tile">
-            <span class="tag tag-bleu">Réseau pro</span>
-            <h3>Mon compte LinkedIn</h3>
-            <p>Suivez l'avancement du projet M2 Management du Sport, l'aménagement de l'utilitaire et les futures conventions locales.</p>
-            <a href="https://www.linkedin.com/in/votre-profil-linkedin" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin btn-sm">in Ouvrir LinkedIn ↗</a>
-          </article>
-          <article class="link-tile">
-            <span class="tag">Vidéos externes</span>
-            <h3>Découvrir l'APA en vidéo</h3>
-            <p>Sélection de vidéos explicatives sur les bienfaits de l'Activité Physique Adaptée pour les seniors et les publics fragiles.</p>
-            <a href="https://www.youtube.com/results?search_query=activite+physique+adaptee+seniors" target="_blank" rel="noopener noreferrer" class="btn btn-video btn-sm">▶ Voir sur YouTube ↗</a>
-          </article>
-          <article class="link-tile">
-            <span class="tag tag-vert">Technique outdoor</span>
-            <h3>Tutoriels marche nordique</h3>
-            <p>Apprenez les bases du mouvement des bâtons et de la posture avant votre première sortie sur les sentiers côtiers.</p>
-            <a href="https://www.youtube.com/results?search_query=marche+nordique+technique+debutant" target="_blank" rel="noopener noreferrer" class="btn btn-video btn-sm">▶ Vidéos marche ↗</a>
-          </article>
-        </div>
-      </div>
-    </section>
+          <a href="contact.html" class="nav-tile">
+            <div>
+              <span class="nav-tile-title">Contact</span>
+              <span class="nav-tile-desc">Téléphone, e-mail, horaires de contact et liens utiles.</span>
+            </div>
+            <span class="nav-tile-arrow">Ouvrir la page</span>
+          </a>
 
-    <section class="cta-banner">
-      <div class="container cta-banner-inner">
-        <div>
-          <h2>Prêt à lancer votre démarche santé ou celle de vos résidents ?</h2>
-          <p>Remplissez notre formulaire rapide pour obtenir un rappel sous 48 h, un devis gratuit ou réserver une première séance découverte.</p>
-        </div>
-        <div class="btn-group mb-0">
-          <a href="formulaire.html" class="btn btn-granit btn-lg">Accéder au formulaire</a>
-          <a href="offres.html" class="btn btn-outline-light btn-lg">Voir les tarifs</a>
-        </div>
+          <a href="reservation-devis.html" class="nav-tile nav-tile-featured">
+            <div>
+              <span class="nav-tile-title">Réservation / devis</span>
+              <span class="nav-tile-desc">Remplir le formulaire en ligne pour réserver une séance ou demander un devis gratuit.</span>
+            </div>
+            <span class="nav-tile-arrow">Accéder au formulaire</span>
+          </a>
+        </nav>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <p class="footer-brand">Cap Granit <strong>APA</strong></p>
-        <p>Enseignement en Activité Physique Adaptée itinérant avec utilitaire équipé sur la Côte de Granit Rose et le Trégor (22).</p>
-        <div class="footer-socials">
-          <!-- REMPLACEZ L'URL LINKEDIN PAR VOTRE VRAI PROFIL -->
-          <a href="https://www.linkedin.com/in/votre-profil-linkedin" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin btn-sm">in LinkedIn ↗</a>
-          <a href="https://www.youtube.com/results?search_query=activite+physique+adaptee+seniors" target="_blank" rel="noopener noreferrer" class="btn btn-granit btn-sm">▶ Vidéos APA ↗</a>
-        </div>
-        <p class="footer-note mt-sm">Statut : Micro-entreprise (projet fictif M2 STAPS Management du Sport).</p>
-      </div>
-      <div>
-        <h4>Accès rapide</h4>
+    <div class="container footer-inner">
+      <p class="footer-brand">Cap Granit <strong>APA</strong> — Micro-entreprise (projet fictif M2 STAPS)</p>
+      <nav aria-label="Liens utiles">
         <ul class="footer-links">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="a-propos.html">Le Projet &amp; la Carte du trajet</a></li>
-          <li><a href="offres.html">Offres, Tarifs &amp; Marche nordique</a></li>
-          <li><a href="partenaires.html">Collectivités, ARS &amp; Partenaires</a></li>
-          <li><a href="informations.html">Informations (Fiche marketing)</a></li>
-          <li><a href="formulaire.html">Formulaire / Devis</a></li>
+          <li><a href="informations.html#rgpd">Données personnelles (RGPD)</a></li>
+          <li><a href="partenaires.html#credits">Crédits des visuels</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div>
-        <h4>Contact &amp; Liens officiels</h4>
-        <ul class="footer-links">
-          <li>Zone : Lannion, Perros-Guirec, Trébeurden &amp; alentours</li>
-          <li>Horaires : Lun–Ven 8 h 30–18 h 30 | Sam matin (marche)</li>
-          <li>E-mail : contact@capgranit-apa.fr</li>
-          <li><a href="https://www.bretagne.ars.sante.fr/" target="_blank" rel="noopener noreferrer">ARS Bretagne ↗</a></li>
-          <li><a href="informations.html#rgpd">Données personnelles &amp; RGPD</a></li>
-          <li><a href="partenaires.html#credits">Crédits &amp; sources des visuels</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p class="mb-0">&copy; 2026 Cap Granit APA — Tous droits réservés. TP M2 STAPS Communication digitale.</p>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Cap Granit APA — Tous droits réservés.</p>
     </div>
   </footer>
 </body>

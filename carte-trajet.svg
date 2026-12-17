@@ -1,131 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 580" width="920" height="580" role="img" aria-label="Carte schématique du trajet et des 5 secteurs hebdomadaires de Cap Granit APA sur la Côte de Granit Rose">
-  <defs>
-    <linearGradient id="merMap" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f2942"/>
-      <stop offset="55%" stop-color="#1b4965"/>
-      <stop offset="100%" stop-color="#296285"/>
-    </linearGradient>
-    <linearGradient id="terreMap" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#faecea"/>
-      <stop offset="100%" stop-color="#f2dfd9"/>
-    </linearGradient>
-    <filter id="ombre" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#091a2c" flood-opacity="0.28"/>
-    </filter>
-  </defs>
-
-  <rect width="920" height="580" rx="22" fill="url(#merMap)"/>
-  <g stroke="#8fc0df" stroke-width="2" fill="none" opacity="0.25">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 580" width="920" height="580" role="img" aria-label="Carte schématique des secteurs hebdomadaires de Cap Granit APA sur la Côte de Granit Rose">
+  <rect width="920" height="580" rx="22" fill="#0f2942"/>
+  <g stroke="#f6d2cc" stroke-width="2" fill="none" opacity="0.28">
     <path d="M35 120 Q75 108 115 120 T195 120"/>
     <path d="M560 95 Q600 83 640 95 T720 95"/>
     <path d="M40 215 Q80 203 120 215"/>
     <path d="M740 165 Q780 153 820 165"/>
   </g>
-  <text x="155" y="132" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#a8d1ea" letter-spacing="4" opacity="0.7">LA MANCHE</text>
+  <text x="155" y="132" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#f6d2cc" letter-spacing="4" opacity="0.65">LA MANCHE</text>
 
   <!-- Littoral Trégor & Côte de Granit Rose -->
-  <path d="
-    M -10 590
-    L -10 380
-    Q 55 340 98 292
-    Q 118 258 142 260
-    Q 166 262 178 228
-    Q 188 186 232 178
-    Q 268 172 292 156
-    Q 330 132 378 134
-    Q 412 138 430 162
-    Q 470 150 518 158
-    Q 572 168 612 204
-    Q 642 228 690 220
-    Q 748 212 790 245
-    Q 845 280 930 278
-    L 930 590 Z"
-    fill="url(#terreMap)" stroke="#c8645d" stroke-width="5"/>
-
-  <path d="M168 232 Q195 186 245 178 Q312 158 355 136 Q395 132 426 160" stroke="#d47a74" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.58"/>
-  <ellipse cx="182" cy="158" rx="28" ry="13" fill="#faecea" stroke="#c8645d" stroke-width="3"/>
+  <path d="M -10 590 L -10 380 Q 55 340 98 292 Q 118 258 142 260 Q 166 262 178 228 Q 188 186 232 178 Q 268 172 292 156 Q 330 132 378 134 Q 412 138 430 162 Q 470 150 518 158 Q 572 168 612 204 Q 642 228 690 220 Q 748 212 790 245 Q 845 280 930 278 L 930 590 Z"
+    fill="#f6d2cc" stroke="#c05d56" stroke-width="5"/>
+  <!-- Bande côtière de granit -->
+  <path d="M168 232 Q195 186 245 178 Q312 158 355 136 Q395 132 426 160" stroke="#c05d56" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.45"/>
+  <ellipse cx="182" cy="158" rx="28" ry="13" fill="#f6d2cc" stroke="#c05d56" stroke-width="3"/>
 
   <!-- Rose des vents -->
   <g transform="translate(838, 84)">
-    <circle r="34" fill="#0f2942" stroke="#f3c6c0" stroke-width="2.5"/>
-    <polygon points="0,-24 6,-4 -6,-4" fill="#d47a74"/>
-    <polygon points="0,24 6,4 -6,4" fill="#ffffff" opacity="0.88"/>
-    <polygon points="24,0 4,6 4,-6" fill="#ffffff" opacity="0.88"/>
-    <polygon points="-24,0 -4,6 -4,-6" fill="#ffffff" opacity="0.88"/>
-    <text x="0" y="-26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="800" fill="#f3c6c0">N</text>
+    <circle r="34" fill="#0f2942" stroke="#f6d2cc" stroke-width="2.5"/>
+    <polygon points="0,-24 6,-4 -6,-4" fill="#c05d56"/>
+    <polygon points="0,24 6,4 -6,4" fill="#ffffff"/>
+    <polygon points="24,0 4,6 4,-6" fill="#ffffff"/>
+    <polygon points="-24,0 -4,6 -4,-6" fill="#ffffff"/>
+    <text x="0" y="-26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#f6d2cc">N</text>
   </g>
 
   <!-- Bandeau titre -->
   <g transform="translate(26, 24)">
-    <rect width="480" height="60" rx="14" fill="#0f2942" stroke="#f1c4bf" stroke-width="1.5" opacity="0.95" filter="url(#ombre)"/>
+    <rect width="486" height="60" rx="14" fill="#0f2942" stroke="#f6d2cc" stroke-width="2"/>
     <text x="20" y="27" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#ffffff">Tournée hebdomadaire — Cap Granit APA</text>
-    <text x="20" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#f3c6c0">5 secteurs optimisés • Réduction des km à vide • Côte de Granit Rose (22)</text>
+    <text x="20" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#f6d2cc">5 secteurs du lundi au vendredi • Marche nordique le samedi</text>
   </g>
 
-  <!-- TRACÉS COLORÉS -->
-  <path d="M 326 410 Q 345 352 366 306" stroke="#0f2942" stroke-width="6" stroke-dasharray="12 7" fill="none" stroke-linecap="round"/>
-  <path d="M 366 306 Q 396 244 418 198 Q 374 152 342 152 Q 438 188 462 244 Q 422 288 366 306" stroke="#b54f49" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <path d="M 326 410 Q 250 368 210 306 Q 160 294 142 266 Q 186 224 246 196 Q 214 176 184 162" stroke="#d97f6c" stroke-width="6" stroke-dasharray="10 6" fill="none" stroke-linecap="round"/>
-  <path d="M 462 244 Q 535 230 595 256 Q 635 305 648 344 Q 492 398 326 410" stroke="#1b4965" stroke-width="5.5" stroke-dasharray="14 8" fill="none" stroke-linecap="round"/>
-  <path d="M 142 266 Q 170 210 246 196 Q 295 162 342 152 Q 390 156 418 198" stroke="#2c7a7b" stroke-width="4" stroke-dasharray="4 6" fill="none" stroke-linecap="round"/>
+  <!-- TRACÉS (palette 3 couleurs + styles de trait distincts pour l'accessibilité) -->
+  <!-- Lundi : bleu foncé tirets longs -->
+  <path d="M 326 410 Q 345 352 366 306" stroke="#0f2942" stroke-width="6" stroke-dasharray="14 8" fill="none" stroke-linecap="round"/>
+  <!-- Mardi : granit plein -->
+  <path d="M 366 306 Q 396 244 418 198 Q 374 152 342 152 Q 438 188 462 244 Q 422 288 366 306" stroke="#c05d56" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Mercredi : granit tirets courts -->
+  <path d="M 326 410 Q 250 368 210 306 Q 160 294 142 266 Q 186 224 246 196 Q 214 176 184 162" stroke="#c05d56" stroke-width="6" stroke-dasharray="7 8" fill="none" stroke-linecap="round"/>
+  <!-- Jeudi : bleu foncé plein -->
+  <path d="M 462 244 Q 535 230 595 256 Q 635 305 648 344 Q 492 398 326 410" stroke="#0f2942" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <!-- Samedi marche : blanc surligné bleu foncé en pointillés -->
+  <path d="M 142 266 Q 170 210 246 196 Q 295 162 342 152 Q 390 156 418 198" stroke="#0f2942" stroke-width="7" stroke-dasharray="2 10" fill="none" stroke-linecap="round"/>
+  <path d="M 142 266 Q 170 210 246 196 Q 295 162 342 152 Q 390 156 418 198" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2 10" fill="none" stroke-linecap="round"/>
 
-  <!-- VILLES avec halos de lisibilité -->
+  <!-- VILLES avec contours de lisibilité -->
   <g font-family="Arial, Helvetica, sans-serif">
-    <circle cx="326" cy="410" r="14" fill="#0f2942" stroke="#ffffff" stroke-width="4" filter="url(#ombre)"/>
-    <text x="326" y="445" text-anchor="middle" font-size="16" font-weight="800" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Lannion</text>
-    <text x="326" y="463" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b54f49" stroke="#faecea" stroke-width="3" paint-order="stroke">Point de départ (Lundi)</text>
+    <circle cx="326" cy="410" r="14" fill="#0f2942" stroke="#ffffff" stroke-width="4"/>
+    <text x="326" y="445" text-anchor="middle" font-size="16" font-weight="800" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Lannion</text>
+    <text x="326" y="463" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2942" stroke="#f6d2cc" stroke-width="4" paint-order="stroke">Départ (lundi)</text>
 
     <circle cx="366" cy="306" r="9" fill="#0f2942" stroke="#ffffff" stroke-width="3"/>
-    <text x="382" y="311" font-size="13" font-weight="700" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Saint-Quay-Perros</text>
+    <text x="382" y="311" font-size="13.5" font-weight="700" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Saint-Quay-Perros</text>
 
-    <circle cx="418" cy="198" r="11" fill="#b54f49" stroke="#ffffff" stroke-width="3"/>
-    <text x="436" y="196" font-size="14" font-weight="800" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Perros-Guirec</text>
-    <text x="436" y="211" font-size="10.5" font-weight="700" fill="#b54f49" stroke="#faecea" stroke-width="3" paint-order="stroke">Marche (Mar 10 h)</text>
+    <circle cx="418" cy="198" r="11" fill="#c05d56" stroke="#ffffff" stroke-width="3"/>
+    <text x="436" y="196" font-size="14" font-weight="800" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Perros-Guirec</text>
+    <text x="436" y="212" font-size="11.5" font-weight="700" fill="#0f2942" stroke="#f6d2cc" stroke-width="4" paint-order="stroke">Marche (mardi 10 h)</text>
 
-    <circle cx="342" cy="152" r="8" fill="#b54f49" stroke="#ffffff" stroke-width="2.5"/>
-    <text x="342" y="128" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff" stroke="#0f2942" stroke-width="4" paint-order="stroke">Ploumanac'h ★</text>
+    <circle cx="342" cy="152" r="8" fill="#c05d56" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="342" y="128" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" stroke="#0f2942" stroke-width="5" paint-order="stroke">Ploumanac'h</text>
 
-    <circle cx="462" cy="244" r="9" fill="#b54f49" stroke="#ffffff" stroke-width="3"/>
-    <text x="478" y="248" font-size="13" font-weight="700" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Louannec</text>
+    <circle cx="462" cy="244" r="9" fill="#c05d56" stroke="#ffffff" stroke-width="3"/>
+    <text x="478" y="248" font-size="13.5" font-weight="700" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Louannec</text>
 
-    <circle cx="246" cy="196" r="10" fill="#d97f6c" stroke="#ffffff" stroke-width="3"/>
-    <text x="242" y="222" text-anchor="middle" font-size="13" font-weight="800" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Trégastel</text>
+    <circle cx="246" cy="196" r="10" fill="#c05d56" stroke="#ffffff" stroke-width="3"/>
+    <text x="242" y="222" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Trégastel</text>
 
-    <circle cx="184" cy="158" r="7" fill="#2c7a7b" stroke="#ffffff" stroke-width="2"/>
-    <text x="176" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff" stroke="#0f2942" stroke-width="3.5" paint-order="stroke">Île-Grande</text>
+    <circle cx="184" cy="158" r="7.5" fill="#0f2942" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="176" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" stroke="#0f2942" stroke-width="4" paint-order="stroke">Île-Grande</text>
 
-    <circle cx="210" cy="306" r="9" fill="#d97f6c" stroke="#ffffff" stroke-width="3"/>
-    <text x="224" y="326" font-size="12.5" font-weight="700" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Pleumeur-Bodou</text>
+    <circle cx="210" cy="306" r="9" fill="#c05d56" stroke="#ffffff" stroke-width="3"/>
+    <text x="224" y="326" font-size="13" font-weight="700" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Pleumeur-Bodou</text>
 
-    <circle cx="142" cy="266" r="10" fill="#d97f6c" stroke="#ffffff" stroke-width="3"/>
-    <text x="122" y="264" text-anchor="end" font-size="13" font-weight="800" fill="#ffffff" stroke="#0f2942" stroke-width="4" paint-order="stroke">Trébeurden</text>
+    <circle cx="142" cy="266" r="10" fill="#c05d56" stroke="#ffffff" stroke-width="3"/>
+    <text x="122" y="264" text-anchor="end" font-size="13.5" font-weight="800" fill="#ffffff" stroke="#0f2942" stroke-width="5" paint-order="stroke">Trébeurden</text>
 
-    <circle cx="595" cy="256" r="10" fill="#1b4965" stroke="#ffffff" stroke-width="3"/>
-    <text x="612" y="253" font-size="13.5" font-weight="800" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Penvénan</text>
+    <circle cx="595" cy="256" r="10" fill="#0f2942" stroke="#ffffff" stroke-width="3"/>
+    <text x="612" y="253" font-size="14" font-weight="800" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Penvénan</text>
 
-    <circle cx="648" cy="344" r="10" fill="#1b4965" stroke="#ffffff" stroke-width="3"/>
-    <text x="665" y="348" font-size="13.5" font-weight="800" fill="#0f2942" stroke="#faecea" stroke-width="4" paint-order="stroke">Tréguier</text>
+    <circle cx="648" cy="344" r="10" fill="#0f2942" stroke="#ffffff" stroke-width="3"/>
+    <text x="665" y="348" font-size="14" font-weight="800" fill="#0f2942" stroke="#f6d2cc" stroke-width="5" paint-order="stroke">Tréguier</text>
   </g>
 
-  <!-- Légende complète -->
+  <!-- Légende très lisible -->
   <g transform="translate(26, 488)" font-family="Arial, Helvetica, sans-serif">
-    <rect width="868" height="72" rx="14" fill="#ffffff" stroke="#d9c6c1" stroke-width="2" filter="url(#ombre)"/>
-    <line x1="22" y1="26" x2="58" y2="26" stroke="#0f2942" stroke-width="5" stroke-dasharray="10 5"/>
-    <text x="66" y="30" font-size="12" font-weight="700" fill="#0f2942">Lundi : Lannion / St-Quay (~25 km)</text>
+    <rect width="868" height="72" rx="14" fill="#ffffff" stroke="#c05d56" stroke-width="2"/>
+    <line x1="22" y1="26" x2="58" y2="26" stroke="#0f2942" stroke-width="5" stroke-dasharray="12 6"/>
+    <text x="66" y="30" font-size="12.5" font-weight="700" fill="#0f2942">Lundi : Lannion / St-Quay (~25 km)</text>
 
-    <line x1="295" y1="26" x2="331" y2="26" stroke="#b54f49" stroke-width="5"/>
-    <text x="339" y="30" font-size="12" font-weight="700" fill="#0f2942">Mardi : Perros / Louannec (~32 km)</text>
+    <line x1="295" y1="26" x2="331" y2="26" stroke="#c05d56" stroke-width="5"/>
+    <text x="339" y="30" font-size="12.5" font-weight="700" fill="#0f2942">Mardi : Perros / Louannec (~32 km)</text>
 
-    <line x1="570" y1="26" x2="606" y2="26" stroke="#d97f6c" stroke-width="5" stroke-dasharray="8 4"/>
-    <text x="614" y="30" font-size="12" font-weight="700" fill="#0f2942">Mercredi : Trégastel / Trébeurden (~38 km)</text>
+    <line x1="572" y1="26" x2="608" y2="26" stroke="#c05d56" stroke-width="5" stroke-dasharray="7 6"/>
+    <text x="616" y="30" font-size="12.5" font-weight="700" fill="#0f2942">Mercredi : Trégastel / Trébeurden (~38 km)</text>
 
-    <line x1="22" y1="52" x2="58" y2="52" stroke="#1b4965" stroke-width="5" stroke-dasharray="10 5"/>
-    <text x="66" y="56" font-size="12" font-weight="700" fill="#0f2942">Jeudi : Penvénan / Tréguier (~48 km)</text>
+    <line x1="22" y1="52" x2="58" y2="52" stroke="#0f2942" stroke-width="5"/>
+    <text x="66" y="56" font-size="12.5" font-weight="700" fill="#0f2942">Jeudi : Penvénan / Tréguier (~48 km)</text>
 
     <circle cx="313" cy="52" r="6" fill="#0f2942"/>
-    <text x="328" y="56" font-size="12" font-weight="700" fill="#0f2942">Vendredi : Structures B2B &amp; bilans (~40 km)</text>
+    <text x="328" y="56" font-size="12.5" font-weight="700" fill="#0f2942">Vendredi : Structures &amp; bilans (~40 km)</text>
 
-    <line x1="600" y1="52" x2="636" y2="52" stroke="#2c7a7b" stroke-width="4" stroke-dasharray="3 5"/>
-    <text x="644" y="56" font-size="12" font-weight="700" fill="#0f2942">Samedi : Marche nordique littoral</text>
+    <line x1="600" y1="52" x2="636" y2="52" stroke="#0f2942" stroke-width="5" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <text x="644" y="56" font-size="12.5" font-weight="700" fill="#0f2942">Samedi : Marche nordique littoral</text>
   </g>
 </svg>

@@ -1,79 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-label="Marche nordique collective sur la Côte de Granit Rose">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-label="Groupe pratiquant la marche nordique sur la Côte de Granit Rose">
   <defs>
     <linearGradient id="mnSky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0f2942"/>
-      <stop offset="65%" stop-color="#4e85aa"/>
       <stop offset="100%" stop-color="#f6d2cc"/>
-    </linearGradient>
-    <linearGradient id="mnSea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1b4965"/>
-      <stop offset="100%" stop-color="#29678c"/>
     </linearGradient>
   </defs>
   <rect width="600" height="230" fill="url(#mnSky)"/>
-  <circle cx="492" cy="86" r="38" fill="#fbe3df" opacity="0.95"/>
-  <!-- Mer bleu breton contrasté -->
-  <rect y="182" width="600" height="96" fill="url(#mnSea)"/>
-  <path d="M0 205 Q80 194 160 205 T320 205 T480 205 T600 205" stroke="#a6cfe8" stroke-width="2.5" fill="none" opacity="0.45"/>
-  <path d="M40 228 Q120 218 200 228 T360 228 T520 228" stroke="#a6cfe8" stroke-width="2" fill="none" opacity="0.32"/>
+  <circle cx="492" cy="86" r="38" fill="#f6d2cc"/>
+  <!-- Mer -->
+  <rect y="182" width="600" height="96" fill="#0f2942"/>
+  <path d="M0 205 Q80 194 160 205 T320 205 T480 205 T600 205" stroke="#f6d2cc" stroke-width="2.5" fill="none" opacity="0.45"/>
+  <path d="M40 228 Q120 218 200 228 T360 228 T520 228" stroke="#f6d2cc" stroke-width="2" fill="none" opacity="0.32"/>
   <!-- Île granit rose -->
-  <path d="M352 190 Q405 142 472 150 Q536 155 578 190 Z" fill="#d47a74"/>
-  <!-- Sentier douanier côtier (sable & granit rose) -->
-  <path d="M0 264 Q180 232 390 256 T600 242 L600 380 L0 380 Z" fill="#edd5cf"/>
-  <path d="M0 302 Q220 268 440 298 T600 284 L600 380 L0 380 Z" fill="#c8645d"/>
-  <!-- Ombres au sol -->
-  <ellipse cx="178" cy="306" rx="34" ry="8" fill="#8c3c37" opacity="0.35"/>
-  <ellipse cx="308" cy="316" rx="38" ry="9" fill="#8c3c37" opacity="0.35"/>
-  <ellipse cx="430" cy="305" rx="32" ry="8" fill="#8c3c37" opacity="0.35"/>
-
-  <!-- Marcheuse 1 (veste rose pâle — fort contraste sur mer bleue) -->
+  <path d="M352 190 Q405 142 472 150 Q536 155 578 190 Z" fill="#c05d56"/>
+  <!-- Sentier -->
+  <path d="M0 264 Q180 232 390 256 T600 242 L600 380 L0 380 Z" fill="#f6d2cc"/>
+  <path d="M0 302 Q220 268 440 298 T600 284 L600 380 L0 380 Z" fill="#c05d56"/>
+  <!-- Ombres -->
+  <ellipse cx="178" cy="306" rx="34" ry="8" fill="#0f2942" opacity="0.3"/>
+  <ellipse cx="308" cy="316" rx="38" ry="9" fill="#0f2942" opacity="0.3"/>
+  <ellipse cx="430" cy="305" rx="32" ry="8" fill="#0f2942" opacity="0.3"/>
+  <!-- Marcheuse 1 -->
   <g transform="translate(172, 148)">
     <line x1="-18" y1="74" x2="-52" y2="154" stroke="#0f2942" stroke-width="4.5" stroke-linecap="round"/>
     <line x1="22" y1="74" x2="-10" y2="156" stroke="#0f2942" stroke-width="4.5" stroke-linecap="round"/>
-    <rect x="-2" y="30" width="14" height="14" rx="5" fill="#edc0aa"/>
-    <circle cx="5" cy="18" r="18" fill="#f2cbb8"/>
+    <rect x="-2" y="30" width="14" height="14" rx="5" fill="#f6d2cc"/>
+    <circle cx="5" cy="18" r="18" fill="#f6d2cc" stroke="#0f2942" stroke-width="1.5"/>
     <path d="M-13 14 Q5 -8 23 14 Q14 8 0 10 Z" fill="#0f2942"/>
-    <rect x="-15" y="40" width="40" height="62" rx="16" fill="#f3c6c0" stroke="#9c3f3a" stroke-width="2"/>
-    <path d="M-13 54 L-24 76" stroke="#f3c6c0" stroke-width="11" stroke-linecap="round"/>
-    <path d="M23 52 L34 76" stroke="#f3c6c0" stroke-width="11" stroke-linecap="round"/>
+    <rect x="-15" y="40" width="40" height="62" rx="16" fill="#f6d2cc" stroke="#0f2942" stroke-width="2"/>
+    <path d="M-13 54 L-24 76" stroke="#f6d2cc" stroke-width="11" stroke-linecap="round"/>
+    <path d="M23 52 L34 76" stroke="#f6d2cc" stroke-width="11" stroke-linecap="round"/>
     <path d="M-2 100 L-16 150" stroke="#0f2942" stroke-width="13" stroke-linecap="round"/>
     <path d="M16 100 L28 150" stroke="#0f2942" stroke-width="13" stroke-linecap="round"/>
-    <ellipse cx="-20" cy="153" rx="10" ry="5" fill="#091a2c"/>
-    <ellipse cx="32" cy="153" rx="10" ry="5" fill="#091a2c"/>
+    <ellipse cx="-20" cy="153" rx="10" ry="5" fill="#0f2942"/>
+    <ellipse cx="32" cy="153" rx="10" ry="5" fill="#0f2942"/>
   </g>
-
-  <!-- Marcheur 2 (veste granit vif — central) -->
+  <!-- Marcheur 2 -->
   <g transform="translate(302, 134)">
-    <line x1="-18" y1="78" x2="-52" y2="170" stroke="#fbe3df" stroke-width="4.5" stroke-linecap="round"/>
-    <line x1="24" y1="78" x2="-10" y2="170" stroke="#fbe3df" stroke-width="4.5" stroke-linecap="round"/>
-    <rect x="-1" y="30" width="14" height="16" rx="5" fill="#e5b39c"/>
-    <circle cx="6" cy="18" r="19" fill="#edc0aa"/>
-    <path d="M-13 13 Q6 -10 25 13 Q14 7 -2 9 Z" fill="#cfd7e0"/>
-    <rect x="-16" y="42" width="44" height="66" rx="17" fill="#b54f49"/>
-    <path d="M-13 56 L-25 80" stroke="#b54f49" stroke-width="12" stroke-linecap="round"/>
-    <path d="M25 56 L37 80" stroke="#b54f49" stroke-width="12" stroke-linecap="round"/>
+    <line x1="-18" y1="78" x2="-52" y2="170" stroke="#f6d2cc" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="24" y1="78" x2="-10" y2="170" stroke="#f6d2cc" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="-1" y="30" width="14" height="16" rx="5" fill="#f6d2cc"/>
+    <circle cx="6" cy="18" r="19" fill="#f6d2cc" stroke="#0f2942" stroke-width="1.5"/>
+    <path d="M-13 13 Q6 -10 25 13 Q14 7 -2 9 Z" fill="#ffffff" stroke="#0f2942" stroke-width="1.5"/>
+    <rect x="-16" y="42" width="44" height="66" rx="17" fill="#c05d56" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M-13 56 L-25 80" stroke="#c05d56" stroke-width="12" stroke-linecap="round"/>
+    <path d="M25 56 L37 80" stroke="#c05d56" stroke-width="12" stroke-linecap="round"/>
     <path d="M-2 106 L-18 166" stroke="#0f2942" stroke-width="14" stroke-linecap="round"/>
     <path d="M18 106 L32 166" stroke="#0f2942" stroke-width="14" stroke-linecap="round"/>
-    <ellipse cx="-22" cy="169" rx="11" ry="5.5" fill="#091a2c"/>
-    <ellipse cx="36" cy="169" rx="11" ry="5.5" fill="#091a2c"/>
+    <ellipse cx="-22" cy="169" rx="11" ry="5.5" fill="#0f2942"/>
+    <ellipse cx="36" cy="169" rx="11" ry="5.5" fill="#0f2942"/>
   </g>
-
-  <!-- Marcheuse 3 (veste blanc écume avec liseré bleu) -->
+  <!-- Marcheuse 3 -->
   <g transform="translate(424, 150)">
     <line x1="-16" y1="74" x2="-46" y2="148" stroke="#0f2942" stroke-width="4" stroke-linecap="round"/>
     <line x1="20" y1="74" x2="-10" y2="148" stroke="#0f2942" stroke-width="4" stroke-linecap="round"/>
-    <rect x="-2" y="28" width="13" height="14" rx="5" fill="#edc0aa"/>
-    <circle cx="5" cy="17" r="17" fill="#f2cbb8"/>
-    <path d="M-12 13 Q5 -6 22 13 Q12 6 -2 9 Z" fill="#8c3c37"/>
-    <rect x="-14" y="39" width="38" height="60" rx="15" fill="#ffffff" stroke="#1b4965" stroke-width="2"/>
+    <rect x="-2" y="28" width="13" height="14" rx="5" fill="#f6d2cc"/>
+    <circle cx="5" cy="17" r="17" fill="#f6d2cc" stroke="#0f2942" stroke-width="1.5"/>
+    <path d="M-12 13 Q5 -6 22 13 Q12 6 -2 9 Z" fill="#c05d56"/>
+    <rect x="-14" y="39" width="38" height="60" rx="15" fill="#ffffff" stroke="#0f2942" stroke-width="2"/>
     <path d="M-12 52 L-22 74" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
     <path d="M22 52 L32 74" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
     <path d="M-1 97 L-15 148" stroke="#0f2942" stroke-width="12" stroke-linecap="round"/>
     <path d="M16 97 L28 148" stroke="#0f2942" stroke-width="12" stroke-linecap="round"/>
-    <ellipse cx="-18" cy="150" rx="10" ry="5" fill="#091a2c"/>
-    <ellipse cx="31" cy="150" rx="10" ry="5" fill="#091a2c"/>
+    <ellipse cx="-18" cy="150" rx="10" ry="5" fill="#0f2942"/>
+    <ellipse cx="31" cy="150" rx="10" ry="5" fill="#0f2942"/>
   </g>
-
-  <rect x="24" y="22" width="246" height="44" rx="22" fill="#0f2942" stroke="#f1c4bf" stroke-width="2"/>
-  <text x="147" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Sorties sur inscription • Bâtons prêtés</text>
+  <rect x="24" y="22" width="258" height="44" rx="22" fill="#0f2942" stroke="#f6d2cc" stroke-width="2"/>
+  <text x="153" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Sur inscription • Bâtons prêtés</text>
 </svg>

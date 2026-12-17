@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Schéma du réseau de partenaires territoriaux de Cap Granit APA">
-  <rect width="640" height="360" rx="20" fill="#fcf1ef"/>
-  <!-- Lignes de connexion -->
-  <g stroke="#d47a74" stroke-width="4" stroke-dasharray="8 6">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Schéma du réseau de partenaires locaux autour de Cap Granit APA">
+  <rect width="640" height="360" rx="20" fill="#f6d2cc"/>
+  <g stroke="#c05d56" stroke-width="4" stroke-dasharray="8 6">
     <line x1="320" y1="180" x2="128" y2="88"/>
     <line x1="320" y1="180" x2="512" y2="88"/>
     <line x1="320" y1="180" x2="128" y2="272"/>
@@ -10,31 +9,31 @@
     <line x1="320" y1="180" x2="320" y2="312"/>
   </g>
   <!-- Centre -->
-  <circle cx="320" cy="180" r="64" fill="#0f2942" stroke="#d47a74" stroke-width="6"/>
+  <circle cx="320" cy="180" r="64" fill="#0f2942" stroke="#c05d56" stroke-width="6"/>
   <text x="320" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff">Cap Granit</text>
-  <text x="320" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="800" fill="#f3c6c0">APA</text>
+  <text x="320" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="800" fill="#f6d2cc">APA</text>
   <!-- Satellites -->
-  <g font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
-    <rect x="44" y="58" width="168" height="54" rx="27" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
-    <text x="128" y="84" fill="#0f2942">Mairies &amp; CCAS</text>
-    <text x="128" y="100" font-size="10.5" fill="#b54f49">Collectivités locales</text>
+  <g font-family="Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">
+    <rect x="38" y="58" width="180" height="56" rx="28" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
+    <text x="128" y="83" fill="#0f2942">Mairies &amp; CCAS</text>
+    <text x="128" y="101" font-size="11.5" font-weight="600" fill="#0f2942">Collectivités locales</text>
 
-    <rect x="428" y="58" width="168" height="54" rx="27" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
-    <text x="512" y="84" fill="#0f2942">EHPAD &amp; Accueil</text>
-    <text x="512" y="100" font-size="10.5" fill="#b54f49">Résidences autonomie</text>
+    <rect x="422" y="58" width="180" height="56" rx="28" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
+    <text x="512" y="83" fill="#0f2942">EHPAD &amp; Accueil</text>
+    <text x="512" y="101" font-size="11.5" font-weight="600" fill="#0f2942">Résidences autonomie</text>
 
-    <rect x="44" y="246" width="168" height="54" rx="27" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
-    <text x="128" y="272" fill="#0f2942">Mutuelles</text>
-    <text x="128" y="288" font-size="10.5" fill="#b54f49">Prévention &amp; caisses</text>
+    <rect x="38" y="246" width="180" height="56" rx="28" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
+    <text x="128" y="271" fill="#0f2942">Mutuelles</text>
+    <text x="128" y="289" font-size="11.5" font-weight="600" fill="#0f2942">Prévention &amp; retraites</text>
 
-    <rect x="428" y="246" width="168" height="54" rx="27" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
-    <text x="512" y="272" fill="#0f2942">ARS Bretagne</text>
-    <text x="512" y="288" font-size="10.5" fill="#b54f49">Sport-Santé &amp; prescription</text>
+    <rect x="422" y="246" width="180" height="56" rx="28" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
+    <text x="512" y="271" fill="#0f2942">ARS Bretagne</text>
+    <text x="512" y="289" font-size="11.5" font-weight="600" fill="#0f2942">Sport-santé régional</text>
 
-    <rect x="236" y="18" width="168" height="44" rx="22" fill="#b54f49"/>
-    <text x="320" y="45" fill="#ffffff">Service dép. du Sport</text>
+    <rect x="224" y="18" width="192" height="46" rx="23" fill="#c05d56"/>
+    <text x="320" y="46" fill="#ffffff">Service dép. du Sport</text>
 
-    <rect x="236" y="294" width="168" height="44" rx="22" fill="#1b4965"/>
-    <text x="320" y="321" fill="#ffffff">Particuliers &amp; Familles</text>
+    <rect x="224" y="294" width="192" height="46" rx="23" fill="#0f2942"/>
+    <text x="320" y="322" fill="#ffffff">Particuliers &amp; Familles</text>
   </g>
 </svg>

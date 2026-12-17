@@ -1,49 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" role="img" aria-label="Intérieur aménagé de l'utilitaire Cap Granit APA et liste du matériel">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" role="img" aria-label="Matériel transporté dans l'utilitaire Cap Granit APA">
   <rect width="700" height="440" rx="20" fill="#0f2942"/>
-  <!-- Titre -->
   <text x="350" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">À bord de l'utilitaire Cap Granit APA</text>
-  <text x="350" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#f3c6c0">Une vraie salle de sport-santé mobile, désinfectée après chaque séance</text>
-  <!-- Caisse utilitaire ouverte (vue de dos) -->
-  <rect x="64" y="96" width="356" height="270" rx="24" fill="#e7f0f7" stroke="#ffffff" stroke-width="8"/>
-  <!-- Étagères -->
-  <rect x="86" y="182" width="312" height="10" rx="5" fill="#0f2942"/>
-  <rect x="86" y="274" width="312" height="10" rx="5" fill="#0f2942"/>
-  <!-- Rangée 1 : Tapis roulés + trousse secours -->
-  <circle cx="122" cy="154" r="24" fill="#c8645d"/><circle cx="122" cy="154" r="10" fill="#f6d2cc"/>
-  <circle cx="174" cy="154" r="24" fill="#1b4965"/><circle cx="174" cy="154" r="10" fill="#89b8d4"/>
-  <circle cx="226" cy="154" r="24" fill="#d47a74"/><circle cx="226" cy="154" r="10" fill="#f6d2cc"/>
-  <rect x="292" y="128" width="84" height="50" rx="10" fill="#ffffff" stroke="#c8645d" stroke-width="4"/>
-  <rect x="328" y="139" width="12" height="28" rx="2" fill="#c8645d"/>
-  <rect x="320" y="147" width="28" height="12" rx="2" fill="#c8645d"/>
-  <!-- Rangée 2 : Haltères, élastiques, coussins équilibre -->
-  <g transform="translate(105, 224)">
+  <text x="350" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#f6d2cc">Matériel désinfecté après chaque rendez-vous</text>
+  <!-- Caisse utilitaire -->
+  <rect x="52" y="96" width="368" height="270" rx="24" fill="#ffffff" stroke="#f6d2cc" stroke-width="6"/>
+  <rect x="76" y="182" width="320" height="10" rx="5" fill="#0f2942"/>
+  <rect x="76" y="274" width="320" height="10" rx="5" fill="#0f2942"/>
+  <!-- Rangée 1 : Tapis + trousse -->
+  <circle cx="116" cy="154" r="24" fill="#c05d56"/><circle cx="116" cy="154" r="10" fill="#f6d2cc"/>
+  <circle cx="168" cy="154" r="24" fill="#0f2942"/><circle cx="168" cy="154" r="10" fill="#f6d2cc"/>
+  <circle cx="220" cy="154" r="24" fill="#c05d56"/><circle cx="220" cy="154" r="10" fill="#ffffff"/>
+  <rect x="286" y="128" width="84" height="50" rx="10" fill="#f6d2cc" stroke="#c05d56" stroke-width="4"/>
+  <rect x="322" y="139" width="12" height="28" rx="2" fill="#c05d56"/>
+  <rect x="314" y="147" width="28" height="12" rx="2" fill="#c05d56"/>
+  <!-- Rangée 2 : Haltères, coussin, élastiques -->
+  <g transform="translate(98, 224)">
     <rect x="0" y="18" width="52" height="10" rx="4" fill="#0f2942"/>
-    <circle cx="4" cy="23" r="14" fill="#c8645d"/>
-    <circle cx="48" cy="23" r="14" fill="#c8645d"/>
+    <circle cx="4" cy="23" r="14" fill="#c05d56"/>
+    <circle cx="48" cy="23" r="14" fill="#c05d56"/>
   </g>
-  <ellipse cx="224" cy="248" rx="34" ry="18" fill="#1b4965"/>
-  <ellipse cx="224" cy="243" rx="24" ry="9" fill="#5b93b5"/>
-  <path d="M294 252 Q316 218 338 252 T382 252" stroke="#b54f49" stroke-width="8" fill="none" stroke-linecap="round"/>
-  <path d="M294 262 Q316 230 338 262 T382 262" stroke="#0f2942" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <!-- Rangée 3 : Bâtons marche nordique + Swiss ball -->
-  <circle cx="152" cy="322" r="36" fill="#d47a74"/>
-  <path d="M126 308 Q152 292 178 308" stroke="#fbe3df" stroke-width="4" fill="none" opacity="0.6"/>
-  <line x1="220" y1="342" x2="372" y2="306" stroke="#0f2942" stroke-width="7" stroke-linecap="round"/>
-  <line x1="220" y1="354" x2="372" y2="318" stroke="#c8645d" stroke-width="7" stroke-linecap="round"/>
-  <line x1="220" y1="330" x2="372" y2="294" stroke="#1b4965" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="218" cy="248" rx="34" ry="18" fill="#0f2942"/>
+  <ellipse cx="218" cy="243" rx="22" ry="8" fill="#f6d2cc"/>
+  <path d="M286 252 Q308 218 330 252 T374 252" stroke="#c05d56" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M286 262 Q308 230 330 262 T374 262" stroke="#0f2942" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Rangée 3 : Ballon + bâtons -->
+  <circle cx="144" cy="322" r="36" fill="#c05d56"/>
+  <path d="M118 308 Q144 292 170 308" stroke="#f6d2cc" stroke-width="4" fill="none"/>
+  <line x1="212" y1="342" x2="366" y2="306" stroke="#0f2942" stroke-width="7" stroke-linecap="round"/>
+  <line x1="212" y1="354" x2="366" y2="318" stroke="#c05d56" stroke-width="7" stroke-linecap="round"/>
+  <line x1="212" y1="330" x2="366" y2="294" stroke="#0f2942" stroke-width="7" opacity="0.55" stroke-linecap="round"/>
   <!-- Roues -->
-  <rect x="78" y="366" width="52" height="36" rx="12" fill="#091a2c"/>
-  <rect x="354" y="366" width="52" height="36" rx="12" fill="#091a2c"/>
-  <!-- Légende latérale ludique -->
-  <g transform="translate(450, 108)" font-family="Arial, sans-serif">
-    <rect width="218" height="252" rx="18" fill="#1b4965"/>
-    <text x="18" y="32" font-size="14" font-weight="800" fill="#f3c6c0">INVENTAIRE EMBARQUÉ</text>
-    <text x="18" y="66" font-size="13" fill="#ffffff">● Tapis épais désinfectés</text>
-    <text x="18" y="96" font-size="13" fill="#ffffff">● Trousse 1ers secours</text>
-    <text x="18" y="126" font-size="13" fill="#ffffff">● Haltères &amp; lestes légers</text>
-    <text x="18" y="156" font-size="13" fill="#ffffff">● Coussins proprioception</text>
-    <text x="18" y="186" font-size="13" fill="#ffffff">● Élastiques multi-niveaux</text>
-    <text x="18" y="216" font-size="13" fill="#ffffff">● 14 paires bâtons nordiques</text>
-    <text x="18" y="240" font-size="11.5" font-weight="700" fill="#f3c6c0">Chaises pliantes &amp; plots inclus</text>
+  <rect x="68" y="366" width="52" height="32" rx="10" fill="#c05d56"/>
+  <rect x="352" y="366" width="52" height="32" rx="10" fill="#c05d56"/>
+  <!-- Légende latérale haute lisibilité (10.6:1 AAA) -->
+  <g transform="translate(442, 102)" font-family="Arial, sans-serif">
+    <rect width="228" height="258" rx="18" fill="#f6d2cc" stroke="#c05d56" stroke-width="3"/>
+    <text x="18" y="32" font-size="13.5" font-weight="800" fill="#0f2942">MATÉRIEL EMBARQUÉ</text>
+    <text x="18" y="66" font-size="13" font-weight="700" fill="#0f2942">• Tapis épais désinfectés</text>
+    <text x="18" y="96" font-size="13" font-weight="700" fill="#0f2942">• Trousse de secours</text>
+    <text x="18" y="126" font-size="13" font-weight="700" fill="#0f2942">• Haltères et lestes légers</text>
+    <text x="18" y="156" font-size="13" font-weight="700" fill="#0f2942">• Coussins d'équilibre</text>
+    <text x="18" y="186" font-size="13" font-weight="700" fill="#0f2942">• Élastiques progressifs</text>
+    <text x="18" y="216" font-size="13" font-weight="700" fill="#0f2942">• 14 paires de bâtons</text>
+    <text x="18" y="242" font-size="11.5" font-weight="700" fill="#0f2942">Chaises pliantes et plots inclus</text>
   </g>
 </svg>
