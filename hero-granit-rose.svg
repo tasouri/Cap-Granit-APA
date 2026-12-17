@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="Utilitaire Cap Granit APA le long de la Côte de Granit Rose">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="48%" stop-color="#275a80"/>
+      <stop offset="82%" stop-color="#f0b6ad"/>
+      <stop offset="100%" stop-color="#f9dad5"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4965"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="granite1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3968f"/>
+      <stop offset="100%" stop-color="#b5524b"/>
+    </linearGradient>
+    <linearGradient id="granite2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d47a74"/>
+      <stop offset="100%" stop-color="#8c3c37"/>
+    </linearGradient>
+  </defs>
+  <!-- Ciel coucher de soleil breton -->
+  <rect width="800" height="360" fill="url(#sky)"/>
+  <!-- Étoiles subtiles & nuages -->
+  <circle cx="95" cy="70" r="2.2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="155" cy="48" r="1.8" fill="#ffffff" opacity="0.4"/>
+  <circle cx="290" cy="82" r="2" fill="#ffffff" opacity="0.45"/>
+  <circle cx="520" cy="60" r="1.8" fill="#ffffff" opacity="0.35"/>
+  <ellipse cx="210" cy="145" rx="70" ry="18" fill="#f9dad5" opacity="0.25"/>
+  <ellipse cx="590" cy="128" rx="85" ry="20" fill="#ffffff" opacity="0.18"/>
+  <!-- Soleil doux -->
+  <circle cx="585" cy="245" r="56" fill="#fbe3df" opacity="0.95"/>
+  <circle cx="585" cy="245" r="78" fill="#f4beb6" opacity="0.25"/>
+  <!-- Mer -->
+  <rect y="280" width="800" height="170" fill="url(#sea)"/>
+  <!-- Reflets sur l'eau -->
+  <rect x="520" y="294" width="130" height="6" rx="3" fill="#f6cbc4" opacity="0.65"/>
+  <rect x="542" y="310" width="86" height="5" rx="2.5" fill="#f6cbc4" opacity="0.48"/>
+  <rect x="556" y="325" width="58" height="4" rx="2" fill="#f6cbc4" opacity="0.35"/>
+  <path d="M20 330 Q65 322 110 330 T200 330" stroke="#7fb2cf" stroke-width="2.5" fill="none" opacity="0.35"/>
+  <path d="M260 352 Q310 344 360 352 T460 352" stroke="#7fb2cf" stroke-width="2.5" fill="none" opacity="0.35"/>
+  <!-- Voilier clin d'œil passion voile -->
+  <g transform="translate(470, 232)">
+    <path d="M18 48 L60 48 L52 57 L24 57 Z" fill="#0f2942"/>
+    <path d="M38 10 L38 47 L56 44 Z" fill="#ffffff"/>
+    <path d="M36 16 L36 47 L22 45 Z" fill="#f3c6c0"/>
+  </g>
+  <!-- Phare de Ploumanac'h stylisé en granit rose -->
+  <g transform="translate(650, 175)">
+    <path d="M-22 118 Q-12 72 22 65 Q68 60 88 92 Q105 110 112 126 L-30 126 Z" fill="url(#granite2)"/>
+    <polygon points="34,12 52,12 58,82 28,82" fill="#d47a74" stroke="#8c3c37" stroke-width="1.5"/>
+    <rect x="31" y="28" width="24" height="10" fill="#0f2942"/>
+    <rect x="33" y="4" width="20" height="10" fill="#fbe3df"/>
+    <polygon points="31,4 43,-8 55,4" fill="#0f2942"/>
+    <circle cx="43" cy="9" r="3.5" fill="#ffd98a"/>
+  </g>
+  <!-- Chaos de granit rose au premier plan -->
+  <path d="M0 375 Q45 315 115 322 Q165 326 195 362 Q225 340 268 358 Q290 368 300 400 L0 400 Z" fill="url(#granite1)"/>
+  <path d="M520 390 Q575 342 645 352 Q695 335 755 360 Q785 355 800 372 L800 430 L500 430 Z" fill="url(#granite1)"/>
+  <!-- Route côtière -->
+  <path d="M0 408 Q250 385 520 404 T800 396 L800 560 L0 560 Z" fill="#1b3348"/>
+  <path d="M0 408 Q250 385 520 404 T800 396" stroke="#f1c4bf" stroke-width="5" fill="none" opacity="0.65"/>
+  <path d="M35 478 Q220 458 430 472 T770 462" stroke="#ffffff" stroke-width="5" stroke-dasharray="28 24" fill="none" opacity="0.55"/>
+  <!-- Touches herbes lande bretonne -->
+  <ellipse cx="90" cy="525" rx="95" ry="26" fill="#0f2942"/>
+  <ellipse cx="705" cy="530" rx="115" ry="28" fill="#0f2942"/>
+  <!-- Utilitaire Cap Granit APA (moderne & sympathique) -->
+  <g transform="translate(215, 315)">
+    <!-- Ombre portée -->
+    <ellipse cx="165" cy="144" rx="165" ry="16" fill="#091a2c" opacity="0.65"/>
+    <!-- Carrosserie principale -->
+    <path d="M18 35 Q18 14 42 14 L224 14 Q246 14 256 32 L286 72 L316 80 Q328 84 328 100 L328 124 Q328 134 316 134 L22 134 Q10 134 10 120 L10 46 Q10 35 18 35 Z" fill="#ffffff"/>
+    <!-- Bande décorative granit rose + bleu foncé -->
+    <rect x="10" y="96" width="318" height="22" fill="#0f2942"/>
+    <path d="M10 92 L220 92 L238 110 L10 110 Z" fill="#d47a74"/>
+    <!-- Pare-brise et fenêtre cabine -->
+    <path d="M226 28 L250 28 L277 69 L226 69 Z" fill="#1b4965"/>
+    <path d="M232 34 L247 34 L268 63 L232 63 Z" fill="#89b8d4" opacity="0.45"/>
+    <!-- Poignée porte -->
+    <rect x="234" y="79" width="16" height="5" rx="2.5" fill="#0f2942"/>
+    <!-- Phare avant -->
+    <rect x="314" y="96" width="13" height="11" rx="4" fill="#ffe49e"/>
+    <!-- Feu arrière -->
+    <rect x="10" y="84" width="8" height="22" rx="2" fill="#c8534c"/>
+    <!-- Logo & texte sur le flanc -->
+    <circle cx="58" cy="54" r="21" fill="#0f2942"/>
+    <path d="M44 62 Q49 46 60 47 Q68 48 73 62 Z" fill="#e3968f"/>
+    <path d="M58 39 L67 56 L58 55 Z" fill="#ffffff"/>
+    <text x="90" y="53" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#0f2942">CAP GRANIT</text>
+    <text x="90" y="75" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#b54f49" letter-spacing="1.2">APA • MOBILE</text>
+    <!-- Galerie de toit avec bâtons & tapis -->
+    <rect x="34" y="6" width="165" height="6" rx="3" fill="#0f2942"/>
+    <rect x="46" y="-4" width="76" height="11" rx="5.5" fill="#c8645d"/>
+    <line x1="130" y1="2" x2="195" y2="-2" stroke="#0f2942" stroke-width="4" stroke-linecap="round"/>
+    <!-- Roues -->
+    <g transform="translate(76, 132)">
+      <circle r="27" fill="#091a2c"/>
+      <circle r="15" fill="#dfe7ee"/>
+      <circle r="6" fill="#d47a74"/>
+    </g>
+    <g transform="translate(262, 132)">
+      <circle r="27" fill="#091a2c"/>
+      <circle r="15" fill="#dfe7ee"/>
+      <circle r="6" fill="#d47a74"/>
+    </g>
+  </g>
+  <!-- Badge flottant ludique -->
+  <g transform="translate(36, 36)">
+    <rect width="232" height="58" rx="16" fill="#ffffff" opacity="0.96"/>
+    <circle cx="30" cy="29" r="14" fill="#f9e9e7"/>
+    <text x="30" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="15">🚐</text>
+    <text x="54" y="26" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#0f2942">Votre salle APA mobile</text>
+    <text x="54" y="44" font-family="Arial, sans-serif" font-size="11.5" font-weight="600" fill="#b54f49">Côte de Granit Rose • 22</text>
+  </g>
+</svg>

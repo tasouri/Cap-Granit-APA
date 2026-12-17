@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Offres, Tarifs &amp; Marche nordique — Cap Granit APA</title>
-  <meta name="description" content="Découvrez nos séances d'APA à domicile, interventions en EHPAD et sorties de marche nordique avec inscription sur la Côte de Granit Rose.">
-  <link rel="stylesheet" href="css/style.css">
+  <title>Offres, Tarifs & Marche nordique — Cap Granit APA</title>
+  <meta name="description" content="Séances d'APA à domicile, ateliers en EHPAD et mairies, planning et tarifs de marche nordique sur la Côte de Granit Rose, plus mini-quiz de choix de formule.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
@@ -13,10 +13,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-mark" aria-hidden="true">CG</span>
+        <img src="logo-cap-granit.svg" alt="Logo Cap Granit APA" class="brand-logo">
         <span class="brand-text">Cap Granit <strong>APA</strong></span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu de navigation">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir ou fermer le menu">
       <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
         <span></span>
         <span></span>
@@ -38,118 +38,160 @@
   <main id="contenu-principal">
     <section class="page-banner">
       <div class="container">
-        <p class="eyebrow">Prestations &amp; Tarifs indicatifs</p>
-        <h1>Des formules adaptées à chaque public</h1>
-        <p>Séances individuelles à domicile, ateliers en établissement médico-social ou marche nordique conviviale en plein air.</p>
-      </div>
-    </section>
-
-    <section class="section" id="domicile">
-      <div class="container">
-        <div class="grid grid-2 align-center">
-          <div>
-            <span class="tag">Particuliers (B2C)</span>
-            <h2>Séances d'APA à domicile</h2>
-            <p>
-              Idéales pour les seniors, les personnes en situation de handicap ou toute personne souhaitant reprendre une activité physique sécurisée après une hospitalisation ou avec une pathologie chronique (sur avis médical si nécessaire).
-            </p>
-            <ul class="check-list">
-              <li>Bilan initial de mobilité, d'équilibre et des objectifs personnels</li>
-              <li>Durée : 45 min à 60 min selon la fatigabilité</li>
-              <li>Matériel intégralement fourni et installé dans votre pièce de vie</li>
-              <li>Suivi de progression envoyé à l'aidant ou au médecin traitant avec votre accord</li>
-            </ul>
-            <a href="formulaire.html" class="btn btn-primary">Demander une séance d'essai</a>
-          </div>
-          <div class="price-card">
-            <h3>Fourchettes tarifaires B2C*</h3>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Formule</th>
-                    <th>Durée</th>
-                    <th>Tarif indicatif</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Bilan initial personnalisé</td>
-                    <td>60 min</td>
-                    <td>40 € (offert pour un pack 10)</td>
-                  </tr>
-                  <tr>
-                    <td>Séance à l'unité</td>
-                    <td>45–60 min</td>
-                    <td>50 € à 60 €</td>
-                  </tr>
-                  <tr>
-                    <td>Forfait 10 séances</td>
-                    <td>10 × 60 min</td>
-                    <td>450 € à 520 €</td>
-                  </tr>
-                  <tr>
-                    <td>Duo à domicile (conjoint / proche)</td>
-                    <td>60 min</td>
-                    <td>65 € la séance</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="small-note">*Déplacement inclus dans le secteur du jour. Certains contrats de mutuelle prennent en charge tout ou partie de l'APA sur prescription : renseignez-vous auprès de votre organisme.</p>
-          </div>
+        <p class="eyebrow">Prestations &amp; fourchettes tarifaires</p>
+        <h1>Des formules claires pour chaque envie de bouger</h1>
+        <p>Particulier, proche aidant, directeur d'établissement ou amateur de grands bols d'air : choisissez le format adapté à votre rythme et à votre secteur.</p>
+        <div class="btn-group mt-md mb-0">
+          <a href="#quiz-formule" class="btn btn-granit btn-sm">Mini-quiz : quelle formule ?</a>
+          <a href="#domicile" class="btn btn-outline-light btn-sm">APA à domicile</a>
+          <a href="#structures" class="btn btn-outline-light btn-sm">Structures &amp; Mairies</a>
+          <a href="#marche-nordique" class="btn btn-outline-light btn-sm">Marche nordique</a>
+          <a href="#faq" class="btn btn-outline-light btn-sm">FAQ</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="structures">
+    <section class="section section-granit" id="quiz-formule">
       <div class="container">
-        <div class="grid grid-2 align-center">
-          <div class="price-card">
-            <h3>Forfaits structures &amp; mairies*</h3>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Prestation</th>
-                    <th>Taille du groupe</th>
-                    <th>Tarif indicatif</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Atelier EHPAD / résidence autonomie</td>
-                    <td>6 à 12 résidents</td>
-                    <td>70 € à 90 € / séance (1 h)</td>
-                  </tr>
-                  <tr>
-                    <td>Cycle prévention des chutes (12 séances)</td>
-                    <td>8 à 15 seniors</td>
-                    <td>850 € à 1 100 € / cycle</td>
-                  </tr>
-                  <tr>
-                    <td>Journée / demi-journée événementielle</td>
-                    <td>Multi-ateliers</td>
-                    <td>Sur devis personnalisé</td>
-                  </tr>
-                </tbody>
-              </table>
+        <div class="section-header">
+          <p class="eyebrow">Guide interactif ludique</p>
+          <h2>Quelle formule est faite pour vous ?</h2>
+          <p>Cliquez sur la situation qui vous ressemble le plus pour découvrir la recommandation idéale.</p>
+        </div>
+        <div class="grid grid-3">
+          <details class="accordion">
+            <summary>🏠 « Je veux bouger chez moi en toute sécurité »</summary>
+            <div class="accordion-body">
+              <p><strong>Recommandation :</strong> Bilan initial + forfait 10 séances d'<strong>APA à domicile</strong>. Idéal si la distance ou la fatigue freine les déplacements.</p>
+              <a href="#domicile" class="btn btn-primary btn-sm">Voir les tarifs domicile</a>
             </div>
-            <p class="small-note">*Tarifs HT indicatifs (franchise en base de TVA en micro-entreprise selon seuils en vigueur), facturation mensuelle ou au trimestre sur convention.</p>
+          </details>
+          <details class="accordion">
+            <summary>🏥 « Je représente un EHPAD ou une mairie »</summary>
+            <div class="accordion-body">
+              <p><strong>Recommandation :</strong> Un <strong>atelier hebdomadaire</strong> ou un <strong>cycle prévention des chutes de 12 séances</strong> clé en main avec bilans chiffrés.</p>
+              <a href="#structures" class="btn btn-primary btn-sm">Voir les forfaits B2B</a>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>🥾 « J'aime la mer, marcher et voir du monde »</summary>
+            <div class="accordion-body">
+              <p><strong>Recommandation :</strong> Une <strong>séance découverte de marche nordique</strong> (bâtons prêtés gratuitement la première fois) sur les sentiers côtiers.</p>
+              <a href="#marche-nordique" class="btn btn-granit btn-sm">Voir le planning marche</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="domicile">
+      <div class="container grid grid-2">
+        <div>
+          <span class="tag">Particuliers (B2C)</span>
+          <h2>Séances d'APA à domicile</h2>
+          <p>
+            Conçues pour les seniors, les personnes en situation de handicap ou en reprise post-hospitalisation, nos séances sur mesure s'adaptent chaque semaine à votre forme du jour, votre environnement et vos objectifs (autonomie, équilibre, confiance, souplesse).
+          </p>
+          <ul class="check-list">
+            <li>Bilan initial complet de mobilité et d'équilibre inclus dans les packs</li>
+            <li>Séance de 45 à 60 min avec échauffement doux, exercices ludiques et retour au calme</li>
+            <li>Matériel entièrement apporté, installé puis rangé par l'enseignant</li>
+            <li>Compte rendu synthétique transmis à l'aidant ou au médecin sur demande</li>
+          </ul>
+          <div class="btn-group mb-0">
+            <a href="formulaire.html" class="btn btn-granit">Demander une séance d'essai</a>
+            <a href="https://www.youtube.com/results?search_query=exercices+equilibre+senior+domicile" target="_blank" rel="noopener noreferrer" class="btn btn-video btn-sm">▶ Aperçu vidéo exercices ↗</a>
           </div>
-          <div>
-            <span class="tag tag-green">EHPAD &bull; Associations &bull; Mairies</span>
-            <h2>Interventions en structures d'accueil</h2>
-            <p>
-              Nous accompagnons les directeurs d'établissement, animateurs, coordinatrices de CCAS et associations locales pour mettre en place des séances régulières fiables et traçables.
-            </p>
-            <ul class="check-list">
-              <li>Groupes constitués par niveau fonctionnel (assis, debout avec appui, autonome)</li>
-              <li>Fiches de présence et bilans trimestriels transmis à l'équipe soignante ou municipale</li>
-              <li>Matériel dédié fourni (aucun investissement lourd requis pour la structure)</li>
-              <li>Continuité de service et créneau fixe chaque semaine</li>
-            </ul>
+        </div>
+        <div class="price-card info-box-accent">
+          <h3>Fourchettes tarifaires B2C*</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Formule</th>
+                  <th>Durée</th>
+                  <th>Tarif indicatif</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Bilan initial personnalisé</td>
+                  <td>60 min</td>
+                  <td>40 € (offert pour un pack 10)</td>
+                </tr>
+                <tr>
+                  <td>Séance à l'unité</td>
+                  <td>45–60 min</td>
+                  <td>50 € à 60 €</td>
+                </tr>
+                <tr>
+                  <td>Forfait 10 séances</td>
+                  <td>10 × 60 min</td>
+                  <td>450 € à 520 €</td>
+                </tr>
+                <tr>
+                  <td>Séance duo (conjoint / proche)</td>
+                  <td>60 min</td>
+                  <td>65 € la séance</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small-note mt-sm">*Déplacement inclus dans la commune du jour de tournée. Certaines mutuelles proposent un forfait annuel sport-santé sur prescription : vérifiez votre contrat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="structures">
+      <div class="container grid grid-2">
+        <div class="price-card info-box-bleu">
+          <h3>Forfaits structures &amp; collectivités*</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Prestation</th>
+                  <th>Groupe</th>
+                  <th>Tarif indicatif</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Atelier EHPAD / résidence autonomie</td>
+                  <td>6 à 12 pers.</td>
+                  <td>70 € à 90 € / h</td>
+                </tr>
+                <tr>
+                  <td>Cycle prévention des chutes (12 séances)</td>
+                  <td>8 à 15 seniors</td>
+                  <td>850 € à 1 100 € / cycle</td>
+                </tr>
+                <tr>
+                  <td>Événement / Semaine Bleue / forum</td>
+                  <td>Multi-ateliers</td>
+                  <td>Sur devis personnalisé</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small-note mt-sm">*Tarifs indicatifs (micro-entreprise en franchise de TVA selon seuils légaux), facturation mensuelle ou trimestrielle sur convention.</p>
+        </div>
+        <div>
+          <span class="tag tag-bleu">EHPAD &bull; Associations &bull; Mairies</span>
+          <h2>Interventions en structures d'accueil</h2>
+          <p>
+            Nous accompagnons les directeurs d'établissement, animateurs, coordinatrices de CCAS et responsables associatifs pour déployer des ateliers fiables, stimulants et faciles à valoriser auprès des familles et financeurs.
+          </p>
+          <ul class="check-list">
+            <li>Groupes homogènes (assis, debout avec appui, marche autonome)</li>
+            <li>Fiches d'assiduité et bilans trimestriels de satisfaction inclus</li>
+            <li>Zéro achat de matériel à prévoir par l'établissement</li>
+            <li>Interlocuteur unique et régularité hebdomadaire garantie</li>
+          </ul>
+          <div class="btn-group mb-0">
             <a href="formulaire.html" class="btn btn-primary">Demander un devis structure</a>
+            <a href="partenaires.html" class="btn btn-outline">Voir les partenariats</a>
           </div>
         </div>
       </div>
@@ -158,9 +200,9 @@
     <section class="section" id="marche-nordique">
       <div class="container">
         <div class="section-header">
-          <span class="tag tag-marine">Sorties collectives &bull; Sur inscription</span>
+          <span class="tag tag-vert">Sorties collectives &bull; Sur inscription</span>
           <h2>Marche nordique sur la Côte de Granit Rose</h2>
-          <p>Des séances encadrées de 1 h 30 pour développer l'endurance, la posture et le lien social sur les plus beaux sentiers du littoral. Prêt de bâtons inclus pour les premières séances.</p>
+          <p>1 h 30 de mouvement dynamique au grand air, mêlant renforcement du haut du corps, souffle et convivialité. Les bâtons sont prêtés gratuitement lors de votre découverte.</p>
         </div>
 
         <div class="table-wrap">
@@ -168,67 +210,76 @@
             <thead>
               <tr>
                 <th>Créneau</th>
-                <th>Lieu de rendez-vous (secteur)</th>
+                <th>Lieu de rendez-vous</th>
                 <th>Niveau / Public</th>
-                <th>Places</th>
-                <th>Tarif indicatif</th>
+                <th>Capacité</th>
+                <th>Tarif unitaire</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Mardi — 10 h 00 à 11 h 30</td>
+                <td><strong>Mardi</strong> — 10 h 00 à 11 h 30</td>
                 <td>Perros-Guirec (plage de Trestraou / sentier doux)</td>
-                <td>Doux / reprise (allure modérée)</td>
+                <td>Doux / reprise en douceur</td>
                 <td>12 pers. max</td>
-                <td>12 € / séance</td>
+                <td>12 €</td>
               </tr>
               <tr>
-                <td>Jeudi — 14 h 00 à 15 h 30</td>
+                <td><strong>Jeudi</strong> — 14 h 00 à 15 h 30</td>
                 <td>Trégastel / Île-Grande (terrain peu accidenté)</td>
                 <td>Adapté &amp; seniors actifs</td>
                 <td>12 pers. max</td>
-                <td>12 € / séance</td>
+                <td>12 €</td>
               </tr>
               <tr>
-                <td>Samedi — 9 h 30 à 11 h 00</td>
+                <td><strong>Samedi</strong> — 9 h 30 à 11 h 00</td>
                 <td>Rotation : Trébeurden, Pleumeur-Bodou, Lannion</td>
                 <td>Intermédiaire (tout public)</td>
                 <td>14 pers. max</td>
-                <td>12 € / séance</td>
+                <td>12 €</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div class="info-callout margin-top-md">
+        <div class="info-callout mt-md">
           <div>
-            <h3>Cartes &amp; abonnements marche nordique</h3>
-            <p>Séance découverte offerte (selon places disponibles) &bull; Carte 10 séances : <strong>95 €</strong> (valable 6 mois) &bull; Forfait trimestre illimité (1 séance/semaine) : <strong>110 €</strong>.</p>
+            <h3>Cartes, découverte &amp; vidéos préparatoires</h3>
+            <p class="mb-0">Séance découverte offerte (selon places disponibles) &bull; Carte 10 séances : <strong>95 €</strong> (valable 6 mois) &bull; Trimestre (1 séance/sem.) : <strong>110 €</strong>.</p>
           </div>
-          <a href="formulaire.html" class="btn btn-accent">Réserver ma place</a>
+          <div class="btn-group mb-0">
+            <a href="formulaire.html" class="btn btn-granit">Réserver ma place</a>
+            <a href="https://www.youtube.com/results?search_query=marche+nordique+technique+debutant" target="_blank" rel="noopener noreferrer" class="btn btn-video btn-sm">▶ Tutoriel vidéo ↗</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section section-white" id="faq">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Informations pratiques</p>
-          <h2>Horaires et modalités</h2>
+          <p class="eyebrow">Questions fréquentes</p>
+          <h2>Tout savoir avant votre première séance</h2>
         </div>
-        <div class="grid grid-3">
-          <div class="info-box">
-            <h3>Horaires d'intervention</h3>
-            <p>Du lundi au vendredi de 8 h 30 à 18 h 30, et le samedi matin de 9 h 00 à 12 h 00 pour les sorties de marche nordique.</p>
-          </div>
-          <div class="info-box">
-            <h3>Zone couverte</h3>
-            <p>Perros-Guirec, Lannion, Trébeurden, Trégastel, Pleumeur-Bodou, Louannec, Saint-Quay-Perros et communes rurales limitrophes (rayon ~25 km).</p>
-          </div>
-          <div class="info-box">
-            <h3>Moyens de contact</h3>
-            <p>Priorité au <a href="formulaire.html">formulaire de demande</a> (réponse sous 48 h), ou par e-mail à <strong>contact@capgranit-apa.fr</strong>.</p>
-          </div>
+        <div class="accordion-list">
+          <details class="accordion">
+            <summary>Faut-il obligatoirement une ordonnance médicale ?</summary>
+            <div class="accordion-body">
+              <p>Pour un public en bonne santé ou en prévention senior classique, non : un échange préalable suffit. En cas d'affection de longue durée (ALD) ou de sortie récente d'hospitalisation, l'avis ou la prescription d'APA par le médecin traitant est vivement recommandé et facilite parfois un remboursement mutuelle.</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Que se passe-t-il en cas de forte pluie pour la marche nordique ?</summary>
+            <div class="accordion-body">
+              <p>En Bretagne, une petite bruine n'arrête pas le groupe ! En cas de vigilance vent fort ou pluie battante, les inscrits sont prévenus au moins 2 h avant pour un report ou un atelier mobilité en salle communale partenaire.</p>
+            </div>
+          </details>
+          <details class="accordion">
+            <summary>Comment savoir quel jour l'utilitaire passe dans ma commune ?</summary>
+            <div class="accordion-body">
+              <p>Consultez la <a href="a-propos.html#trajet">carte du trajet hebdomadaire</a> ou remplissez le <a href="formulaire.html">formulaire</a> : nous vous confirmerons le créneau disponible sous 48 h ouvrées.</p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -238,34 +289,39 @@
     <div class="container footer-grid">
       <div>
         <p class="footer-brand">Cap Granit <strong>APA</strong></p>
-        <p>Enseignement en Activité Physique Adaptée itinérant sur la Côte de Granit Rose et le Trégor (22).</p>
-        <p class="footer-note">Statut : Micro-entreprise (projet fictif M2 STAPS Management du Sport).</p>
+        <p>Enseignement en Activité Physique Adaptée itinérant avec utilitaire équipé sur la Côte de Granit Rose et le Trégor (22).</p>
+        <div class="footer-socials">
+          <!-- REMPLACEZ L'URL LINKEDIN PAR VOTRE VRAI PROFIL -->
+          <a href="https://www.linkedin.com/in/votre-profil-linkedin" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin btn-sm">in LinkedIn ↗</a>
+          <a href="https://www.youtube.com/results?search_query=activite+physique+adaptee+seniors" target="_blank" rel="noopener noreferrer" class="btn btn-granit btn-sm">▶ Vidéos APA ↗</a>
+        </div>
+        <p class="footer-note mt-sm">Statut : Micro-entreprise (projet fictif M2 STAPS Management du Sport).</p>
       </div>
       <div>
-        <h4>Navigation</h4>
+        <h4>Accès rapide</h4>
         <ul class="footer-links">
           <li><a href="index.html">Accueil</a></li>
-          <li><a href="a-propos.html">Le Projet</a></li>
-          <li><a href="offres.html">Offres &amp; Marche nordique</a></li>
-          <li><a href="partenaires.html">Collectivités &amp; Partenaires</a></li>
-          <li><a href="informations.html">Informations (Marketing)</a></li>
-          <li><a href="formulaire.html">Formulaire / Contact</a></li>
+          <li><a href="a-propos.html">Le Projet &amp; la Carte du trajet</a></li>
+          <li><a href="offres.html">Offres, Tarifs &amp; Marche nordique</a></li>
+          <li><a href="partenaires.html">Collectivités, ARS &amp; Partenaires</a></li>
+          <li><a href="informations.html">Informations (Fiche marketing)</a></li>
+          <li><a href="formulaire.html">Formulaire / Devis</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact &amp; Mentions</h4>
+        <h4>Contact &amp; Liens officiels</h4>
         <ul class="footer-links">
-          <li>Zone : Perros-Guirec, Lannion, Trébeurden &amp; alentours</li>
+          <li>Zone : Lannion, Perros-Guirec, Trébeurden &amp; alentours</li>
           <li>Horaires : Lun–Ven 8 h 30–18 h 30 | Sam matin (marche)</li>
           <li>E-mail : contact@capgranit-apa.fr</li>
-          <li>Tél. : 06 00 00 00 00 (à compléter)</li>
+          <li><a href="https://www.bretagne.ars.sante.fr/" target="_blank" rel="noopener noreferrer">ARS Bretagne ↗</a></li>
           <li><a href="informations.html#rgpd">Données personnelles &amp; RGPD</a></li>
-          <li><a href="partenaires.html#credits">Crédits images</a></li>
+          <li><a href="partenaires.html#credits">Crédits &amp; sources des visuels</a></li>
         </ul>
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>&copy; 2026 Cap Granit APA — Tous droits réservés. Réalisé dans le cadre du TP M2 STAPS Communication digitale.</p>
+      <p class="mb-0">&copy; 2026 Cap Granit APA — Tous droits réservés. TP M2 STAPS Communication digitale.</p>
     </div>
   </footer>
 </body>
